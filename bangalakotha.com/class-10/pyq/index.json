@@ -1,1051 +1,3298 @@
 {
-  "title": "Class 10 Madhyamik previous-year question papers (source archive)",
-  "generated_at": "2026-12-16T21:35:57.424750+00:00",
-  "source_pages_supplied": [
-    "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-    "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html"
-  ],
-  "year_pages": {
-    "2020": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
-    "2022": "https://www.kolom.in/2022/03/2022-pdf-wb-madhyamik-question-paper.html",
-    "2023": "https://www.kolom.in/2023/03/2023-pdf-wb-madhyamik-question-paper.html",
-    "2024": "https://www.kolom.in/2024/02/2024-pdf-wb-madhyamik-question-paper.html",
-    "2025": "https://www.kolom.in/2025/02/wb-madhyamik-question-paper-2025.html",
-    "2026": "https://www.kolom.in/2026/02/2026-pdf-wb-madhyamik-question-paper.html"
+ "title": "Class 10 Madhyamik previous-year question papers (source archive)",
+ "generated_at": "2026-12-16T22:10:16.077058+00:00",
+ "source_pages_supplied": [
+  "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+  "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html"
+ ],
+ "year_pages": {
+  "2020": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
+  "2022": "https://www.kolom.in/2022/03/2022-pdf-wb-madhyamik-question-paper.html",
+  "2023": "https://www.kolom.in/2023/03/2023-pdf-wb-madhyamik-question-paper.html",
+  "2024": "https://www.kolom.in/2024/02/2024-pdf-wb-madhyamik-question-paper.html",
+  "2025": "https://www.kolom.in/2025/02/wb-madhyamik-question-paper-2025.html",
+  "2026": "https://www.kolom.in/2026/02/2026-pdf-wb-madhyamik-question-paper.html"
+ },
+ "summary": {
+  "unique_files": 140,
+  "total_bytes": 356359337,
+  "by_year": {
+   "2017": 7,
+   "2017-2026": 8,
+   "2018": 7,
+   "2019": 7,
+   "2020": 14,
+   "2022": 14,
+   "2023": 14,
+   "2024": 15,
+   "2025": 27,
+   "2026": 27
   },
-  "summary": {
-    "unique_files": 45,
-    "total_occurrences": 52,
-    "total_bytes": 185407216,
-    "by_year": {
-      "2020": 7,
-      "2022": 7,
-      "2023": 7,
-      "2024": 8,
-      "2025": 8,
-      "2026": 8
-    },
-    "by_subject": {
-      "bengali": 6,
-      "english": 6,
-      "geography": 6,
-      "history": 6,
-      "life-science": 6,
-      "mathematics": 6,
-      "physical-science": 6,
-      "all-subjects": 3
-    },
-    "failures": 0
+  "by_subject": {
+   "all-subjects": 5,
+   "bengali": 17,
+   "english": 18,
+   "geography": 20,
+   "history": 20,
+   "life-science": 20,
+   "mathematics": 20,
+   "physical-science": 20
   },
-  "files": [
+  "failures": 0,
+  "note": "2020-2026 kolom.in scans + 2017-2026 madhyamikquestionpapers.com official papers, version scans and bundles; same year+subject may have multiple scans (suffixes: -official, -bengali-version, -english-version, -scan, bundle)."
+ },
+ "files": [
+  {
+   "year": "2020",
+   "subject": "bengali",
+   "subject_bn": "বাংলা",
+   "path": "sources/class-10/pyq/2020/bengali/madhyamik-2020-bengali.pdf",
+   "original_filename": "Bengali Madhyamik Question Paper 2020.pdf",
+   "size_bytes": 3591113,
+   "sha256": "140648102f641c965261707ce211efef8156f31b0ddaf152bbc020c733e050b0",
+   "pages": 15,
+   "occurrences": [
     {
-      "year": "2020",
-      "subject": "bengali",
-      "subject_bn": "বাংলা",
-      "path": "sources/class-10/pyq/2020/bengali/madhyamik-2020-bengali.pdf",
-      "original_filename": "Bengali Madhyamik Question Paper 2020.pdf",
-      "size_bytes": 3591113,
-      "sha256": "140648102f641c965261707ce211efef8156f31b0ddaf152bbc020c733e050b0",
-      "pages": 15,
-      "occurrences": [
-        {
-          "year": "2020",
-          "subject_bn": "বাংলা",
-          "subject": "bengali",
-          "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1VjuQrTgp9jKkSxMDOlLy8KIjWJFGgqbN/view?usp=sharing",
-          "drive_file_id": "1VjuQrTgp9jKkSxMDOlLy8KIjWJFGgqbN"
-        },
-        {
-          "year": "2020",
-          "subject_bn": "বাংলা",
-          "subject": "bengali",
-          "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
-          "via": "direct user-supplied page",
-          "download_url": "https://drive.google.com/file/d/1VjuQrTgp9jKkSxMDOlLy8KIjWJFGgqbN/view?usp=sharing",
-          "drive_file_id": "1VjuQrTgp9jKkSxMDOlLy8KIjWJFGgqbN"
-        }
-      ]
+     "year": "2020",
+     "subject_bn": "বাংলা",
+     "subject": "bengali",
+     "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1VjuQrTgp9jKkSxMDOlLy8KIjWJFGgqbN/view?usp=sharing",
+     "drive_file_id": "1VjuQrTgp9jKkSxMDOlLy8KIjWJFGgqbN"
     },
     {
-      "year": "2020",
-      "subject": "english",
-      "subject_bn": "ইংরেজি",
-      "path": "sources/class-10/pyq/2020/english/madhyamik-2020-english.pdf",
-      "original_filename": "English Madhyamik Question Paper 2020.pdf",
-      "size_bytes": 3731932,
-      "sha256": "464a44018bb7328af3316d234f8af24a8f09f539dfd23a2559c3bf1092b9edb7",
-      "pages": 15,
-      "occurrences": [
-        {
-          "year": "2020",
-          "subject_bn": "ইংরেজি",
-          "subject": "english",
-          "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1WndocL5aPccmEjWxT_nbFOjJtV1Xuego/view?usp=sharing",
-          "drive_file_id": "1WndocL5aPccmEjWxT_nbFOjJtV1Xuego"
-        },
-        {
-          "year": "2020",
-          "subject_bn": "ইংরেজি",
-          "subject": "english",
-          "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
-          "via": "direct user-supplied page",
-          "download_url": "https://drive.google.com/file/d/1WndocL5aPccmEjWxT_nbFOjJtV1Xuego/view?usp=sharing",
-          "drive_file_id": "1WndocL5aPccmEjWxT_nbFOjJtV1Xuego"
-        }
-      ]
-    },
-    {
-      "year": "2020",
-      "subject": "geography",
-      "subject_bn": "ভূগোল",
-      "path": "sources/class-10/pyq/2020/geography/madhyamik-2020-geography.pdf",
-      "original_filename": "Geography Madhyamik Question Paper 2020.pdf",
-      "size_bytes": 3234130,
-      "sha256": "7ac8677e447611b673e202d6563d2b7a55891533f2fb1cace4e92f6290645c16",
-      "pages": 16,
-      "occurrences": [
-        {
-          "year": "2020",
-          "subject_bn": "ভূগোল",
-          "subject": "geography",
-          "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1S3JI-2Yf7sbrGxeH8NW1IT7aRPS7Y3PC/view?usp=sharing",
-          "drive_file_id": "1S3JI-2Yf7sbrGxeH8NW1IT7aRPS7Y3PC"
-        },
-        {
-          "year": "2020",
-          "subject_bn": "ভূগোল",
-          "subject": "geography",
-          "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
-          "via": "direct user-supplied page",
-          "download_url": "https://drive.google.com/file/d/1S3JI-2Yf7sbrGxeH8NW1IT7aRPS7Y3PC/view?usp=sharing",
-          "drive_file_id": "1S3JI-2Yf7sbrGxeH8NW1IT7aRPS7Y3PC"
-        }
-      ]
-    },
-    {
-      "year": "2020",
-      "subject": "history",
-      "subject_bn": "ইতিহাস",
-      "path": "sources/class-10/pyq/2020/history/madhyamik-2020-history.pdf",
-      "original_filename": "History Madhyamik Question Paper 2020.pdf",
-      "size_bytes": 2656570,
-      "sha256": "a72f6c2d0215b244502f72a99cf883e56801ff5d629e3f5f3f95f9942ba9e7d7",
-      "pages": 12,
-      "occurrences": [
-        {
-          "year": "2020",
-          "subject_bn": "ইতিহাস",
-          "subject": "history",
-          "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1qxIrmwx_M82iIWu7d8aMc5PrMEuxa_Qt/view?usp=sharing",
-          "drive_file_id": "1qxIrmwx_M82iIWu7d8aMc5PrMEuxa_Qt"
-        },
-        {
-          "year": "2020",
-          "subject_bn": "ইতিহাস",
-          "subject": "history",
-          "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
-          "via": "direct user-supplied page",
-          "download_url": "https://drive.google.com/file/d/1qxIrmwx_M82iIWu7d8aMc5PrMEuxa_Qt/view?usp=sharing",
-          "drive_file_id": "1qxIrmwx_M82iIWu7d8aMc5PrMEuxa_Qt"
-        }
-      ]
-    },
-    {
-      "year": "2020",
-      "subject": "life-science",
-      "subject_bn": "জীবন বিজ্ঞান",
-      "path": "sources/class-10/pyq/2020/life-science/madhyamik-2020-life-science.pdf",
-      "original_filename": "Life Sc Madhyamik Question Paper 2020.pdf",
-      "size_bytes": 4434271,
-      "sha256": "f72831c714f43b98171ac5b03745788b3ef9a6123bffab6688eb5f4239c7303a",
-      "pages": 16,
-      "occurrences": [
-        {
-          "year": "2020",
-          "subject_bn": "জীবন বিজ্ঞান",
-          "subject": "life-science",
-          "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/17IM_iZzbv5PqH61ketSHVLS22SjxkD_0/view?usp=sharing",
-          "drive_file_id": "17IM_iZzbv5PqH61ketSHVLS22SjxkD_0"
-        },
-        {
-          "year": "2020",
-          "subject_bn": "জীবন বিজ্ঞান",
-          "subject": "life-science",
-          "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
-          "via": "direct user-supplied page",
-          "download_url": "https://drive.google.com/file/d/17IM_iZzbv5PqH61ketSHVLS22SjxkD_0/view?usp=sharing",
-          "drive_file_id": "17IM_iZzbv5PqH61ketSHVLS22SjxkD_0"
-        }
-      ]
-    },
-    {
-      "year": "2020",
-      "subject": "mathematics",
-      "subject_bn": "অঙ্ক",
-      "path": "sources/class-10/pyq/2020/mathematics/madhyamik-2020-mathematics.pdf",
-      "original_filename": "Math Madhyamik Question Paper 2020.pdf",
-      "size_bytes": 3931828,
-      "sha256": "03cbace82ddeabd6d75c3347d1275425be161353410a7f2b04a83919a87b0cb0",
-      "pages": 16,
-      "occurrences": [
-        {
-          "year": "2020",
-          "subject_bn": "অঙ্ক",
-          "subject": "mathematics",
-          "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1v0MX-wxfncetwiCb2Z8ScILLqOccm8Ex/view?usp=sharing",
-          "drive_file_id": "1v0MX-wxfncetwiCb2Z8ScILLqOccm8Ex"
-        },
-        {
-          "year": "2020",
-          "subject_bn": "অঙ্ক",
-          "subject": "mathematics",
-          "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
-          "via": "direct user-supplied page",
-          "download_url": "https://drive.google.com/file/d/1v0MX-wxfncetwiCb2Z8ScILLqOccm8Ex/view?usp=sharing",
-          "drive_file_id": "1v0MX-wxfncetwiCb2Z8ScILLqOccm8Ex"
-        }
-      ]
-    },
-    {
-      "year": "2020",
-      "subject": "physical-science",
-      "subject_bn": "ভৌত বিজ্ঞান",
-      "path": "sources/class-10/pyq/2020/physical-science/madhyamik-2020-physical-science.pdf",
-      "original_filename": "Physical Sc Madhyamik Question Paper 2020.pdf",
-      "size_bytes": 3321448,
-      "sha256": "d086f93d569a0e91a34549ebac021339a3b180f44e88d3313b66ca2a59a62b26",
-      "pages": 16,
-      "occurrences": [
-        {
-          "year": "2020",
-          "subject_bn": "ভৌত বিজ্ঞান",
-          "subject": "physical-science",
-          "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1cDDoaxAp4hoPiCfn2VLzF_cHhjqgN4ch/view?usp=sharing",
-          "drive_file_id": "1cDDoaxAp4hoPiCfn2VLzF_cHhjqgN4ch"
-        },
-        {
-          "year": "2020",
-          "subject_bn": "ভৌত বিজ্ঞান",
-          "subject": "physical-science",
-          "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
-          "via": "direct user-supplied page",
-          "download_url": "https://drive.google.com/file/d/1cDDoaxAp4hoPiCfn2VLzF_cHhjqgN4ch/view?usp=sharing",
-          "drive_file_id": "1cDDoaxAp4hoPiCfn2VLzF_cHhjqgN4ch"
-        }
-      ]
-    },
-    {
-      "year": "2022",
-      "subject": "bengali",
-      "subject_bn": "বাংলা",
-      "path": "sources/class-10/pyq/2022/bengali/madhyamik-2022-bengali.pdf",
-      "original_filename": "Madhyamik Bengali Question Paper 2022.pdf",
-      "size_bytes": 3145504,
-      "sha256": "be52ceb87b6c31fc83a7e3beed8103dd6e075ff80d7d3fc7d2edbe68ea214256",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2022",
-          "subject_bn": "বাংলা",
-          "subject": "bengali",
-          "source_page": "https://www.kolom.in/2022/03/2022-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1SUqSDsOkyxVxC_tZmM8smmMW4HrwDHZV/view?usp=sharing",
-          "drive_file_id": "1SUqSDsOkyxVxC_tZmM8smmMW4HrwDHZV"
-        }
-      ]
-    },
-    {
-      "year": "2022",
-      "subject": "english",
-      "subject_bn": "ইংরেজি",
-      "path": "sources/class-10/pyq/2022/english/madhyamik-2022-english.pdf",
-      "original_filename": "Madhyamik English Question Paper 2022.pdf",
-      "size_bytes": 7286139,
-      "sha256": "bb2d78f5d8c642d38f91daf82f5ba10649a9df1443feadaafc53a0cca2542693",
-      "pages": 14,
-      "occurrences": [
-        {
-          "year": "2022",
-          "subject_bn": "ইংরেজি",
-          "subject": "english",
-          "source_page": "https://www.kolom.in/2022/03/2022-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1O0ulxPT2MQ4OPqUeYyE3A7mfrWNQDvO2/view?usp=sharing",
-          "drive_file_id": "1O0ulxPT2MQ4OPqUeYyE3A7mfrWNQDvO2"
-        }
-      ]
-    },
-    {
-      "year": "2022",
-      "subject": "geography",
-      "subject_bn": "ভূগোল",
-      "path": "sources/class-10/pyq/2022/geography/madhyamik-2022-geography.pdf",
-      "original_filename": "Madhyamik Geography Question Paper 2022.pdf",
-      "size_bytes": 3349645,
-      "sha256": "36f8106f38501fa1c0c091f70367e11249b8ae36bb055816bae4bf9c7b9fb9fb",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2022",
-          "subject_bn": "ভূগোল",
-          "subject": "geography",
-          "source_page": "https://www.kolom.in/2022/03/2022-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1bUkLDnBZgk55KtlTddTKa5pILBJEaxh3/view?usp=sharing",
-          "drive_file_id": "1bUkLDnBZgk55KtlTddTKa5pILBJEaxh3"
-        }
-      ]
-    },
-    {
-      "year": "2022",
-      "subject": "history",
-      "subject_bn": "ইতিহাস",
-      "path": "sources/class-10/pyq/2022/history/madhyamik-2022-history.pdf",
-      "original_filename": "Madhyamik History Question Paper 2022.pdf",
-      "size_bytes": 3933917,
-      "sha256": "852846d69a5a212dbad0ee7ad49a9de7d6bbd9a67b06e08f2f8afd5a559d1647",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2022",
-          "subject_bn": "ইতিহাস",
-          "subject": "history",
-          "source_page": "https://www.kolom.in/2022/03/2022-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/12Yd8q3S24BYPnBDBAFOtZJP_9Wa187gM/view?usp=sharing",
-          "drive_file_id": "12Yd8q3S24BYPnBDBAFOtZJP_9Wa187gM"
-        }
-      ]
-    },
-    {
-      "year": "2022",
-      "subject": "life-science",
-      "subject_bn": "জীবন বিজ্ঞান",
-      "path": "sources/class-10/pyq/2022/life-science/madhyamik-2022-life-science.pdf",
-      "original_filename": "Madhyamik Life Science Question Paper 2022.pdf",
-      "size_bytes": 5677427,
-      "sha256": "9206086debe2c9937f493cbf9b1307f1f3669cfed5062dcdb40f53441c5ab1dc",
-      "pages": 16,
-      "occurrences": [
-        {
-          "year": "2022",
-          "subject_bn": "জীবন বিজ্ঞান",
-          "subject": "life-science",
-          "source_page": "https://www.kolom.in/2022/03/2022-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/13i8NTeCX8odr_TI3hFcARlpysT0VwEd5/view?usp=sharing",
-          "drive_file_id": "13i8NTeCX8odr_TI3hFcARlpysT0VwEd5"
-        }
-      ]
-    },
-    {
-      "year": "2022",
-      "subject": "mathematics",
-      "subject_bn": "অঙ্ক",
-      "path": "sources/class-10/pyq/2022/mathematics/madhyamik-2022-mathematics.pdf",
-      "original_filename": "Madhyamik Math Question Paper 2022.pdf",
-      "size_bytes": 2807141,
-      "sha256": "24cefa14dfe2474f68e90d6ba52d30a90443c840fe3d7f9cddcdb7e73b5d0b90",
-      "pages": 7,
-      "occurrences": [
-        {
-          "year": "2022",
-          "subject_bn": "অঙ্ক",
-          "subject": "mathematics",
-          "source_page": "https://www.kolom.in/2022/03/2022-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1VIEIN2qCHjukDjQRN8muwBpELR8u5vnn/view?usp=sharing",
-          "drive_file_id": "1VIEIN2qCHjukDjQRN8muwBpELR8u5vnn"
-        }
-      ]
-    },
-    {
-      "year": "2022",
-      "subject": "physical-science",
-      "subject_bn": "ভৌত বিজ্ঞান",
-      "path": "sources/class-10/pyq/2022/physical-science/madhyamik-2022-physical-science.pdf",
-      "original_filename": "Madhyamik Physical Science Question Paper 2022.pdf",
-      "size_bytes": 2580456,
-      "sha256": "3f6fe83c024d75d32bd6af10a96c24c4223994665bec434b60a9b15325d79917",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2022",
-          "subject_bn": "ভৌত বিজ্ঞান",
-          "subject": "physical-science",
-          "source_page": "https://www.kolom.in/2022/03/2022-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/12xM3lxmjD5XT11N2vkLilmAgd6LYD3qr/view?usp=sharing",
-          "drive_file_id": "12xM3lxmjD5XT11N2vkLilmAgd6LYD3qr"
-        }
-      ]
-    },
-    {
-      "year": "2023",
-      "subject": "bengali",
-      "subject_bn": "বাংলা",
-      "path": "sources/class-10/pyq/2023/bengali/madhyamik-2023-bengali.pdf",
-      "original_filename": "Madhyamik Bengali Question Paper 2023.pdf",
-      "size_bytes": 2001977,
-      "sha256": "ed66d1d3aa841269103ad79ec4f0b20714aa9eb46cb859b0653f4c9691f71a44",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2023",
-          "subject_bn": "বাংলা",
-          "subject": "bengali",
-          "source_page": "https://www.kolom.in/2023/03/2023-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/178s115hVOK-Jk4U9A9jwAtqtz4GNf0s1/view?usp=sharing",
-          "drive_file_id": "178s115hVOK-Jk4U9A9jwAtqtz4GNf0s1"
-        }
-      ]
-    },
-    {
-      "year": "2023",
-      "subject": "english",
-      "subject_bn": "ইংরেজি",
-      "path": "sources/class-10/pyq/2023/english/madhyamik-2023-english.pdf",
-      "original_filename": "Madhyamik English Question Paper 2023.pdf",
-      "size_bytes": 1376912,
-      "sha256": "87cbe6926b24a61b39a9a92cbc70900034b039c320b3ff36c80cbf9d4dab5ce9",
-      "pages": 13,
-      "occurrences": [
-        {
-          "year": "2023",
-          "subject_bn": "ইংরেজি",
-          "subject": "english",
-          "source_page": "https://www.kolom.in/2023/03/2023-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/14ZdpK2BDPLSdTCiRwlsADLtvZndR0qPr/view?usp=sharing",
-          "drive_file_id": "14ZdpK2BDPLSdTCiRwlsADLtvZndR0qPr"
-        }
-      ]
-    },
-    {
-      "year": "2023",
-      "subject": "geography",
-      "subject_bn": "ভূগোল",
-      "path": "sources/class-10/pyq/2023/geography/madhyamik-2023-geography.pdf",
-      "original_filename": "Madhyamik Geography Question Paper 2023.pdf",
-      "size_bytes": 1155815,
-      "sha256": "effb7863aef701d4d083f8fcd2144a12a95b1ab25b964c1f8dbf6691110f0c64",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2023",
-          "subject_bn": "ভূগোল",
-          "subject": "geography",
-          "source_page": "https://www.kolom.in/2023/03/2023-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1xwnl9iYEEfbPBgLJR862A_c9qnPzFjZt/view?usp=sharing",
-          "drive_file_id": "1xwnl9iYEEfbPBgLJR862A_c9qnPzFjZt"
-        }
-      ]
-    },
-    {
-      "year": "2023",
-      "subject": "history",
-      "subject_bn": "ইতিহাস",
-      "path": "sources/class-10/pyq/2023/history/madhyamik-2023-history.pdf",
-      "original_filename": "Madhyamik History Question Paper 2023.pdf",
-      "size_bytes": 1200675,
-      "sha256": "bd8eb622828e7ae69233d966458c9e7421a7d814c1a7ed33451f3593f5c76d6a",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2023",
-          "subject_bn": "ইতিহাস",
-          "subject": "history",
-          "source_page": "https://www.kolom.in/2023/03/2023-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1MfsoWAs07JtZAxtP-2DJQ-AfCSSt8uNR/view?usp=sharing",
-          "drive_file_id": "1MfsoWAs07JtZAxtP-2DJQ-AfCSSt8uNR"
-        }
-      ]
-    },
-    {
-      "year": "2023",
-      "subject": "life-science",
-      "subject_bn": "জীবন বিজ্ঞান",
-      "path": "sources/class-10/pyq/2023/life-science/madhyamik-2023-life-science.pdf",
-      "original_filename": "Madhyamik Life Science Question Paper 2023.pdf",
-      "size_bytes": 1495219,
-      "sha256": "655e062e63124f379ef839ad7181a9b6c2bdebfb93a60a362d2388eeccc2a7f0",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2023",
-          "subject_bn": "জীবন বিজ্ঞান",
-          "subject": "life-science",
-          "source_page": "https://www.kolom.in/2023/03/2023-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1HAcDLmCCEBnjO0aoFnG6K2YU4zgUtz7N/view?usp=sharing",
-          "drive_file_id": "1HAcDLmCCEBnjO0aoFnG6K2YU4zgUtz7N"
-        }
-      ]
-    },
-    {
-      "year": "2023",
-      "subject": "mathematics",
-      "subject_bn": "অঙ্ক",
-      "path": "sources/class-10/pyq/2023/mathematics/madhyamik-2023-mathematics.pdf",
-      "original_filename": "Madhyamik Math Question Paper 2023.pdf",
-      "size_bytes": 1299985,
-      "sha256": "9c22700bf5de133efebec9cebaa193ada9654339cbed64b997f30a4cbf107959",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2023",
-          "subject_bn": "অঙ্ক",
-          "subject": "mathematics",
-          "source_page": "https://www.kolom.in/2023/03/2023-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/195ddbe6xFAYKSJIHuGEt86unItKoKUma/view?usp=sharing",
-          "drive_file_id": "195ddbe6xFAYKSJIHuGEt86unItKoKUma"
-        }
-      ]
-    },
-    {
-      "year": "2023",
-      "subject": "physical-science",
-      "subject_bn": "ভৌত বিজ্ঞান",
-      "path": "sources/class-10/pyq/2023/physical-science/madhyamik-2023-physical-science.pdf",
-      "original_filename": "Madhyamik Physical Science Question Paper 2023.pdf",
-      "size_bytes": 957912,
-      "sha256": "26b6c9a883da91d159ef69a7afa47275825e2f78b293e21ef06eec141887b975",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2023",
-          "subject_bn": "ভৌত বিজ্ঞান",
-          "subject": "physical-science",
-          "source_page": "https://www.kolom.in/2023/03/2023-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1mxsDXycQFX5v0S0cZz_Nst2FQyMB8gKw/view?usp=sharing",
-          "drive_file_id": "1mxsDXycQFX5v0S0cZz_Nst2FQyMB8gKw"
-        }
-      ]
-    },
-    {
-      "year": "2024",
-      "subject": "all-subjects",
-      "subject_bn": "সমস্ত বিষয়",
-      "path": "sources/class-10/pyq/2024/all-subjects/madhyamik-2024-all-subjects.pdf",
-      "original_filename": "WB Madhyamik Question Paper 2024.pdf",
-      "size_bytes": 27102721,
-      "sha256": "55520a5f5e0a5e4a72bddffc6d84e6f411c4f4340b9fec9b0b71ca731458ce0b",
-      "pages": 60,
-      "occurrences": [
-        {
-          "year": "2024",
-          "subject_bn": "সমস্ত বিষয়",
-          "subject": "all-subjects",
-          "source_page": "https://www.kolom.in/2024/02/2024-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/159xw1UakYpYUFluLZxYiDO7L7bg-L6Pd/view?usp=sharing",
-          "drive_file_id": "159xw1UakYpYUFluLZxYiDO7L7bg-L6Pd"
-        }
-      ]
-    },
-    {
-      "year": "2024",
-      "subject": "bengali",
-      "subject_bn": "বাংলা",
-      "path": "sources/class-10/pyq/2024/bengali/madhyamik-2024-bengali.pdf",
-      "original_filename": "WB Madhyamik Bengali Question Paper 2024.pdf",
-      "size_bytes": 2984012,
-      "sha256": "fe7fd9cd82c12b005d014ee0a00f1446faa93ab8d6cad54caf0d634cd0b962d1",
-      "pages": 7,
-      "occurrences": [
-        {
-          "year": "2024",
-          "subject_bn": "বাংলা",
-          "subject": "bengali",
-          "source_page": "https://www.kolom.in/2024/02/2024-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/14AtNLcXu5gSe3j2YspgC36S2alwD1ptD/view?usp=sharing",
-          "drive_file_id": "14AtNLcXu5gSe3j2YspgC36S2alwD1ptD"
-        }
-      ]
-    },
-    {
-      "year": "2024",
-      "subject": "english",
-      "subject_bn": "ইংরেজি",
-      "path": "sources/class-10/pyq/2024/english/madhyamik-2024-english.pdf",
-      "original_filename": "WB Madhyamik English Question Paper 2024.pdf",
-      "size_bytes": 3663108,
-      "sha256": "1f328b6b9df77b219a6b231ca58bd7c5eaa3f5693126258e3e59f0557dab0d8e",
-      "pages": 13,
-      "occurrences": [
-        {
-          "year": "2024",
-          "subject_bn": "ইংরেজি",
-          "subject": "english",
-          "source_page": "https://www.kolom.in/2024/02/2024-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/122ERpmaiF0fCUlA-go_LtuVi_EPWXIjp/view?usp=sharing",
-          "drive_file_id": "122ERpmaiF0fCUlA-go_LtuVi_EPWXIjp"
-        }
-      ]
-    },
-    {
-      "year": "2024",
-      "subject": "geography",
-      "subject_bn": "ভূগোল",
-      "path": "sources/class-10/pyq/2024/geography/madhyamik-2024-geography.pdf",
-      "original_filename": "Geography Madhyamik Question Paper 2024.pdf",
-      "size_bytes": 3799345,
-      "sha256": "595bb941fbf636f33cc245db82ecd55157cc46b5526f38235ed4bacf7580e675",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2024",
-          "subject_bn": "ভূগোল",
-          "subject": "geography",
-          "source_page": "https://www.kolom.in/2024/02/2024-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1L96tRcPzP2XkDW-jr4ePtJsKKGZhxBDz/view?usp=sharing",
-          "drive_file_id": "1L96tRcPzP2XkDW-jr4ePtJsKKGZhxBDz"
-        }
-      ]
-    },
-    {
-      "year": "2024",
-      "subject": "history",
-      "subject_bn": "ইতিহাস",
-      "path": "sources/class-10/pyq/2024/history/madhyamik-2024-history.pdf",
-      "original_filename": "History Madhyamik Question Paper 2024.pdf",
-      "size_bytes": 4073058,
-      "sha256": "496556e110acc61e1584b1e4c70940f2b03ffe7e179dd0d77a5b6274123ae644",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2024",
-          "subject_bn": "ইতিহাস",
-          "subject": "history",
-          "source_page": "https://www.kolom.in/2024/02/2024-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1YiUDEAufMaP6Ke5B-SJdI6m9yLABqaQw/view?usp=sharing",
-          "drive_file_id": "1YiUDEAufMaP6Ke5B-SJdI6m9yLABqaQw"
-        }
-      ]
-    },
-    {
-      "year": "2024",
-      "subject": "life-science",
-      "subject_bn": "জীবন বিজ্ঞান",
-      "path": "sources/class-10/pyq/2024/life-science/madhyamik-2024-life-science.pdf",
-      "original_filename": "Madhyamik Life Science Question Paper 2024.pdf",
-      "size_bytes": 5078589,
-      "sha256": "b3a3147b099515a57022180669494a4f3d4e73561676be608b409c921db3e1e6",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2024",
-          "subject_bn": "জীবন বিজ্ঞান",
-          "subject": "life-science",
-          "source_page": "https://www.kolom.in/2024/02/2024-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1M4okPyr5MxzH9hl1I--mq8vyRZzJTEPt/view?usp=sharing",
-          "drive_file_id": "1M4okPyr5MxzH9hl1I--mq8vyRZzJTEPt"
-        }
-      ]
-    },
-    {
-      "year": "2024",
-      "subject": "mathematics",
-      "subject_bn": "অঙ্ক",
-      "path": "sources/class-10/pyq/2024/mathematics/madhyamik-2024-mathematics.pdf",
-      "original_filename": "Mathematics Madhyamik Question Paper 2024.pdf",
-      "size_bytes": 3836246,
-      "sha256": "df33796ed8886b76d42e6bda615a2dba9197d77eb08c32500348f3984e25d0d0",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2024",
-          "subject_bn": "অঙ্ক",
-          "subject": "mathematics",
-          "source_page": "https://www.kolom.in/2024/02/2024-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1DRNP7yOtk4Mg0WKu_qqj47RQ3Y7ciK8g/view?usp=sharing",
-          "drive_file_id": "1DRNP7yOtk4Mg0WKu_qqj47RQ3Y7ciK8g"
-        }
-      ]
-    },
-    {
-      "year": "2024",
-      "subject": "physical-science",
-      "subject_bn": "ভৌত বিজ্ঞান",
-      "path": "sources/class-10/pyq/2024/physical-science/madhyamik-2024-physical-science.pdf",
-      "original_filename": "Madhyamik Physical Science Question Paper 2024.pdf",
-      "size_bytes": 3883567,
-      "sha256": "9bcc97888f94638b38cf682c939647dfad8557db9f407defeba2f1e686f8f507",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2024",
-          "subject_bn": "ভৌত বিজ্ঞান",
-          "subject": "physical-science",
-          "source_page": "https://www.kolom.in/2024/02/2024-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1-Ci2wKyzxBNcOvH3lNo85YRpDLFNxVrn/view?usp=sharing",
-          "drive_file_id": "1-Ci2wKyzxBNcOvH3lNo85YRpDLFNxVrn"
-        }
-      ]
-    },
-    {
-      "year": "2025",
-      "subject": "all-subjects",
-      "subject_bn": "সমস্ত বিষয়",
-      "path": "sources/class-10/pyq/2025/all-subjects/madhyamik-2025-all-subjects.pdf",
-      "original_filename": "WB Madhyamik Question Paper 2025.pdf",
-      "size_bytes": 19742190,
-      "sha256": "17f94b6b7f96efe53b88d77753b3ec07fe8c26c83774c4f7e54d7864b360917f",
-      "pages": 64,
-      "occurrences": [
-        {
-          "year": "2025",
-          "subject_bn": "সমস্ত বিষয়",
-          "subject": "all-subjects",
-          "source_page": "https://www.kolom.in/2025/02/wb-madhyamik-question-paper-2025.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1FepGfsIbJzYtGgr8Sry3XzOUa8YX-Z9Y/view?usp=sharing",
-          "drive_file_id": "1FepGfsIbJzYtGgr8Sry3XzOUa8YX-Z9Y"
-        }
-      ]
-    },
-    {
-      "year": "2025",
-      "subject": "bengali",
-      "subject_bn": "বাংলা",
-      "path": "sources/class-10/pyq/2025/bengali/madhyamik-2025-bengali.pdf",
-      "original_filename": "WB Madhyamik Bengali Question Paper 2025.pdf",
-      "size_bytes": 864564,
-      "sha256": "cd1d12e91628f1d4da05f572f3fb471182089ab8d8881afcc3809f547a7eb327",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2025",
-          "subject_bn": "বাংলা",
-          "subject": "bengali",
-          "source_page": "https://www.kolom.in/2025/02/wb-madhyamik-question-paper-2025.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1hXcD2Qt8cOvitGrPBqC4bEBw9yxrgVmd/view?usp=sharing",
-          "drive_file_id": "1hXcD2Qt8cOvitGrPBqC4bEBw9yxrgVmd"
-        }
-      ]
-    },
-    {
-      "year": "2025",
-      "subject": "english",
-      "subject_bn": "ইংরেজি",
-      "path": "sources/class-10/pyq/2025/english/madhyamik-2025-english.pdf",
-      "original_filename": "WB Madhyamik English Question Paper 2025.pdf",
-      "size_bytes": 1487244,
-      "sha256": "14e43a3b60d81f030d3a46d66eab7d87f8540d9dcef629a20d4a92543d75a3df",
-      "pages": 16,
-      "occurrences": [
-        {
-          "year": "2025",
-          "subject_bn": "ইংরেজি",
-          "subject": "english",
-          "source_page": "https://www.kolom.in/2025/02/wb-madhyamik-question-paper-2025.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1H1fRLgMiH0OcdXrC19-ZDJ56qvhsQW8Q/view?usp=sharing",
-          "drive_file_id": "1H1fRLgMiH0OcdXrC19-ZDJ56qvhsQW8Q"
-        }
-      ]
-    },
-    {
-      "year": "2025",
-      "subject": "geography",
-      "subject_bn": "ভূগোল",
-      "path": "sources/class-10/pyq/2025/geography/madhyamik-2025-geography.pdf",
-      "original_filename": "WB Madhyamik Geography Question Paper 2025.pdf",
-      "size_bytes": 2704187,
-      "sha256": "68fc75c98f3c17dcbb3026c93ed40f6249938d638081eabdc71bee251bf797c8",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2025",
-          "subject_bn": "ভূগোল",
-          "subject": "geography",
-          "source_page": "https://www.kolom.in/2025/02/wb-madhyamik-question-paper-2025.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1aAKjIiWRW16FV4g_b81OaYiaH_0dRPOn/view?usp=sharing",
-          "drive_file_id": "1aAKjIiWRW16FV4g_b81OaYiaH_0dRPOn"
-        }
-      ]
-    },
-    {
-      "year": "2025",
-      "subject": "history",
-      "subject_bn": "ইতিহাস",
-      "path": "sources/class-10/pyq/2025/history/madhyamik-2025-history.pdf",
-      "original_filename": "WB Madhyamik History Question Paper 2025.pdf",
-      "size_bytes": 4012944,
-      "sha256": "1435d3a099b467543ecdff77aaed70bdb5dec66c50b96f07460f831eaf16d563",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2025",
-          "subject_bn": "ইতিহাস",
-          "subject": "history",
-          "source_page": "https://www.kolom.in/2025/02/wb-madhyamik-question-paper-2025.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/121oKEoIsO2ivJHxO2fht-ic__M_9FyqW/view?usp=sharing",
-          "drive_file_id": "121oKEoIsO2ivJHxO2fht-ic__M_9FyqW"
-        }
-      ]
-    },
-    {
-      "year": "2025",
-      "subject": "life-science",
-      "subject_bn": "জীবন বিজ্ঞান",
-      "path": "sources/class-10/pyq/2025/life-science/madhyamik-2025-life-science.pdf",
-      "original_filename": "WB Madhyamik Life Science Question Paper 2025.pdf",
-      "size_bytes": 4453453,
-      "sha256": "b208e0be72f73a8862fd51a60567b188a3c6792042d96d48254451e64d69b396",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2025",
-          "subject_bn": "জীবন বিজ্ঞান",
-          "subject": "life-science",
-          "source_page": "https://www.kolom.in/2025/02/wb-madhyamik-question-paper-2025.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/15E8Hx_jUH0CN9mqwrf30bBj0GInKEVzQ/view?usp=sharing",
-          "drive_file_id": "15E8Hx_jUH0CN9mqwrf30bBj0GInKEVzQ"
-        }
-      ]
-    },
-    {
-      "year": "2025",
-      "subject": "mathematics",
-      "subject_bn": "অঙ্ক",
-      "path": "sources/class-10/pyq/2025/mathematics/madhyamik-2025-mathematics.pdf",
-      "original_filename": "WB Madhyamik Mathematics Question Paper 2025.pdf",
-      "size_bytes": 2766373,
-      "sha256": "2839f28f57c5658d0e49341b781da018d146bd7f4194471bb8a21fa3607cb6ea",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2025",
-          "subject_bn": "অঙ্ক",
-          "subject": "mathematics",
-          "source_page": "https://www.kolom.in/2025/02/wb-madhyamik-question-paper-2025.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1Zp2m_5DdngkeaG81HEtA8pGNiZhzLZ7D/view?usp=sharing",
-          "drive_file_id": "1Zp2m_5DdngkeaG81HEtA8pGNiZhzLZ7D"
-        }
-      ]
-    },
-    {
-      "year": "2025",
-      "subject": "physical-science",
-      "subject_bn": "ভৌত বিজ্ঞান",
-      "path": "sources/class-10/pyq/2025/physical-science/madhyamik-2025-physical-science.pdf",
-      "original_filename": "WB Madhyamik Physical Science Question Paper 2025.pdf",
-      "size_bytes": 3422086,
-      "sha256": "1534ebfdfd0a504af2582a3820601cfe01daf8945cdf236b0e10c1ee966232b2",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2025",
-          "subject_bn": "ভৌত বিজ্ঞান",
-          "subject": "physical-science",
-          "source_page": "https://www.kolom.in/2025/02/wb-madhyamik-question-paper-2025.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1GzsO7HAe9LGpCAcyksGtN3u8Bfh8aHxW/view?usp=sharing",
-          "drive_file_id": "1GzsO7HAe9LGpCAcyksGtN3u8Bfh8aHxW"
-        }
-      ]
-    },
-    {
-      "year": "2026",
-      "subject": "all-subjects",
-      "subject_bn": "সমস্ত বিষয়",
-      "path": "sources/class-10/pyq/2026/all-subjects/madhyamik-2026-all-subjects.pdf",
-      "original_filename": "MP Question Paper 2026.pdf",
-      "size_bytes": 14150044,
-      "sha256": "a8f80af49318b1b6e9a3bae392415b2ffaf6875fe5a58cf5aed2fe1ad35190dc",
-      "pages": 61,
-      "occurrences": [
-        {
-          "year": "2026",
-          "subject_bn": "সমস্ত বিষয়",
-          "subject": "all-subjects",
-          "source_page": "https://www.kolom.in/2026/02/2026-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/18NSdeao_j66HzEQnGlZ2FpcXEN5kWx9X/view?usp=sharing",
-          "drive_file_id": "18NSdeao_j66HzEQnGlZ2FpcXEN5kWx9X"
-        }
-      ]
-    },
-    {
-      "year": "2026",
-      "subject": "bengali",
-      "subject_bn": "বাংলা",
-      "path": "sources/class-10/pyq/2026/bengali/madhyamik-2026-bengali.pdf",
-      "original_filename": "WB Madhyamik Bengali Question Paper 2026.pdf",
-      "size_bytes": 1326082,
-      "sha256": "3396e92369e45fbf3bc5d9d5ca78f6b006470c2a1940abd10cc0d5c113f064ac",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2026",
-          "subject_bn": "বাংলা",
-          "subject": "bengali",
-          "source_page": "https://www.kolom.in/2026/02/2026-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1zsGBk1GSdauNVbHMWnTPhl0YJGBlQjD5/view?usp=sharing",
-          "drive_file_id": "1zsGBk1GSdauNVbHMWnTPhl0YJGBlQjD5"
-        }
-      ]
-    },
-    {
-      "year": "2026",
-      "subject": "english",
-      "subject_bn": "ইংরেজি",
-      "path": "sources/class-10/pyq/2026/english/madhyamik-2026-english.pdf",
-      "original_filename": "WB Madhyamik English Question Paper 2026.pdf",
-      "size_bytes": 4108155,
-      "sha256": "97d6f90a89f348bcf20c48a4d6ea2b48e4ee5625b8954dd9ae9d38000e94b020",
-      "pages": 13,
-      "occurrences": [
-        {
-          "year": "2026",
-          "subject_bn": "ইংরেজি",
-          "subject": "english",
-          "source_page": "https://www.kolom.in/2026/02/2026-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1_kAkP01YNCE-KYKU0CnL6Zgd1qI-_Oe3/view?usp=sharing",
-          "drive_file_id": "1_kAkP01YNCE-KYKU0CnL6Zgd1qI-_Oe3"
-        }
-      ]
-    },
-    {
-      "year": "2026",
-      "subject": "geography",
-      "subject_bn": "ভূগোল",
-      "path": "sources/class-10/pyq/2026/geography/madhyamik-2026-geography.pdf",
-      "original_filename": "WB Madhyamik Geography Question Paper 2026.pdf",
-      "size_bytes": 723666,
-      "sha256": "cae02cb0e50c254ea5b602dd4c7ee4cdf2410fa4fd8974dc9e213a2ebfd09b47",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2026",
-          "subject_bn": "ভূগোল",
-          "subject": "geography",
-          "source_page": "https://www.kolom.in/2026/02/2026-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1xtApwSZU7aQ0I85ZY23wUvTEluuw0qix/view?usp=sharing",
-          "drive_file_id": "1xtApwSZU7aQ0I85ZY23wUvTEluuw0qix"
-        }
-      ]
-    },
-    {
-      "year": "2026",
-      "subject": "history",
-      "subject_bn": "ইতিহাস",
-      "path": "sources/class-10/pyq/2026/history/madhyamik-2026-history.pdf",
-      "original_filename": "WB Madhyamik History Question Paper 2026.pdf",
-      "size_bytes": 2564783,
-      "sha256": "1bdc097a5add78555fdce6278445042b9b64a0738751db6072a7b9918e0af274",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2026",
-          "subject_bn": "ইতিহাস",
-          "subject": "history",
-          "source_page": "https://www.kolom.in/2026/02/2026-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1w3AlXIZ2gawoL4YgO2ym2D99ONlXWRCs/view?usp=sharing",
-          "drive_file_id": "1w3AlXIZ2gawoL4YgO2ym2D99ONlXWRCs"
-        }
-      ]
-    },
-    {
-      "year": "2026",
-      "subject": "life-science",
-      "subject_bn": "জীবন বিজ্ঞান",
-      "path": "sources/class-10/pyq/2026/life-science/madhyamik-2026-life-science.pdf",
-      "original_filename": "WB Madhyamik Life Science Question Paper 2026.pdf",
-      "size_bytes": 2350168,
-      "sha256": "40f85edf5490e06fef018e5b54f8f218bff9b5caf873f9002a3f6599d543c1ac",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2026",
-          "subject_bn": "জীবন বিজ্ঞান",
-          "subject": "life-science",
-          "source_page": "https://www.kolom.in/2026/02/2026-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1hm5tt42NOb5YF_Hj26bc_I4AajKqEZvy/view?usp=sharing",
-          "drive_file_id": "1hm5tt42NOb5YF_Hj26bc_I4AajKqEZvy"
-        }
-      ]
-    },
-    {
-      "year": "2026",
-      "subject": "mathematics",
-      "subject_bn": "অঙ্ক",
-      "path": "sources/class-10/pyq/2026/mathematics/madhyamik-2026-mathematics.pdf",
-      "original_filename": "WB Madhyamik Math Question Paper 2026.pdf",
-      "size_bytes": 2607390,
-      "sha256": "396799c02df225078ea5c36880284189fdb2967b656c0d85e7c955bcb31eb025",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2026",
-          "subject_bn": "অঙ্ক",
-          "subject": "mathematics",
-          "source_page": "https://www.kolom.in/2026/02/2026-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1b4ASlrIJ4cIc-QgbNnTRkP_SzuN1P4en/view?usp=sharing",
-          "drive_file_id": "1b4ASlrIJ4cIc-QgbNnTRkP_SzuN1P4en"
-        }
-      ]
-    },
-    {
-      "year": "2026",
-      "subject": "physical-science",
-      "subject_bn": "ভৌত বিজ্ঞান",
-      "path": "sources/class-10/pyq/2026/physical-science/madhyamik-2026-physical-science.pdf",
-      "original_filename": "WB Madhyamik Physical Science Question Paper 2026.pdf",
-      "size_bytes": 533225,
-      "sha256": "ea1c24baa22d5495fe88c065720236ecd101638dde8e621673d3744922e500e3",
-      "pages": 8,
-      "occurrences": [
-        {
-          "year": "2026",
-          "subject_bn": "ভৌত বিজ্ঞান",
-          "subject": "physical-science",
-          "source_page": "https://www.kolom.in/2026/02/2026-pdf-wb-madhyamik-question-paper.html",
-          "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
-          "download_url": "https://drive.google.com/file/d/1_bNWoQQSBODT3twb3JlzxREkXgsd56rj/view?usp=sharing",
-          "drive_file_id": "1_bNWoQQSBODT3twb3JlzxREkXgsd56rj"
-        }
-      ]
+     "year": "2020",
+     "subject_bn": "বাংলা",
+     "subject": "bengali",
+     "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
+     "via": "direct user-supplied page",
+     "download_url": "https://drive.google.com/file/d/1VjuQrTgp9jKkSxMDOlLy8KIjWJFGgqbN/view?usp=sharing",
+     "drive_file_id": "1VjuQrTgp9jKkSxMDOlLy8KIjWJFGgqbN"
     }
-  ],
-  "failures": []
+   ]
+  },
+  {
+   "year": "2020",
+   "subject": "english",
+   "subject_bn": "ইংরেজি",
+   "path": "sources/class-10/pyq/2020/english/madhyamik-2020-english.pdf",
+   "original_filename": "English Madhyamik Question Paper 2020.pdf",
+   "size_bytes": 3731932,
+   "sha256": "464a44018bb7328af3316d234f8af24a8f09f539dfd23a2559c3bf1092b9edb7",
+   "pages": 15,
+   "occurrences": [
+    {
+     "year": "2020",
+     "subject_bn": "ইংরেজি",
+     "subject": "english",
+     "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1WndocL5aPccmEjWxT_nbFOjJtV1Xuego/view?usp=sharing",
+     "drive_file_id": "1WndocL5aPccmEjWxT_nbFOjJtV1Xuego"
+    },
+    {
+     "year": "2020",
+     "subject_bn": "ইংরেজি",
+     "subject": "english",
+     "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
+     "via": "direct user-supplied page",
+     "download_url": "https://drive.google.com/file/d/1WndocL5aPccmEjWxT_nbFOjJtV1Xuego/view?usp=sharing",
+     "drive_file_id": "1WndocL5aPccmEjWxT_nbFOjJtV1Xuego"
+    }
+   ]
+  },
+  {
+   "year": "2020",
+   "subject": "geography",
+   "subject_bn": "ভূগোল",
+   "path": "sources/class-10/pyq/2020/geography/madhyamik-2020-geography.pdf",
+   "original_filename": "Geography Madhyamik Question Paper 2020.pdf",
+   "size_bytes": 3234130,
+   "sha256": "7ac8677e447611b673e202d6563d2b7a55891533f2fb1cace4e92f6290645c16",
+   "pages": 16,
+   "occurrences": [
+    {
+     "year": "2020",
+     "subject_bn": "ভূগোল",
+     "subject": "geography",
+     "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1S3JI-2Yf7sbrGxeH8NW1IT7aRPS7Y3PC/view?usp=sharing",
+     "drive_file_id": "1S3JI-2Yf7sbrGxeH8NW1IT7aRPS7Y3PC"
+    },
+    {
+     "year": "2020",
+     "subject_bn": "ভূগোল",
+     "subject": "geography",
+     "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
+     "via": "direct user-supplied page",
+     "download_url": "https://drive.google.com/file/d/1S3JI-2Yf7sbrGxeH8NW1IT7aRPS7Y3PC/view?usp=sharing",
+     "drive_file_id": "1S3JI-2Yf7sbrGxeH8NW1IT7aRPS7Y3PC"
+    }
+   ]
+  },
+  {
+   "year": "2020",
+   "subject": "history",
+   "subject_bn": "ইতিহাস",
+   "path": "sources/class-10/pyq/2020/history/madhyamik-2020-history.pdf",
+   "original_filename": "History Madhyamik Question Paper 2020.pdf",
+   "size_bytes": 2656570,
+   "sha256": "a72f6c2d0215b244502f72a99cf883e56801ff5d629e3f5f3f95f9942ba9e7d7",
+   "pages": 12,
+   "occurrences": [
+    {
+     "year": "2020",
+     "subject_bn": "ইতিহাস",
+     "subject": "history",
+     "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1qxIrmwx_M82iIWu7d8aMc5PrMEuxa_Qt/view?usp=sharing",
+     "drive_file_id": "1qxIrmwx_M82iIWu7d8aMc5PrMEuxa_Qt"
+    },
+    {
+     "year": "2020",
+     "subject_bn": "ইতিহাস",
+     "subject": "history",
+     "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
+     "via": "direct user-supplied page",
+     "download_url": "https://drive.google.com/file/d/1qxIrmwx_M82iIWu7d8aMc5PrMEuxa_Qt/view?usp=sharing",
+     "drive_file_id": "1qxIrmwx_M82iIWu7d8aMc5PrMEuxa_Qt"
+    }
+   ]
+  },
+  {
+   "year": "2020",
+   "subject": "life-science",
+   "subject_bn": "জীবন বিজ্ঞান",
+   "path": "sources/class-10/pyq/2020/life-science/madhyamik-2020-life-science.pdf",
+   "original_filename": "Life Sc Madhyamik Question Paper 2020.pdf",
+   "size_bytes": 4434271,
+   "sha256": "f72831c714f43b98171ac5b03745788b3ef9a6123bffab6688eb5f4239c7303a",
+   "pages": 16,
+   "occurrences": [
+    {
+     "year": "2020",
+     "subject_bn": "জীবন বিজ্ঞান",
+     "subject": "life-science",
+     "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/17IM_iZzbv5PqH61ketSHVLS22SjxkD_0/view?usp=sharing",
+     "drive_file_id": "17IM_iZzbv5PqH61ketSHVLS22SjxkD_0"
+    },
+    {
+     "year": "2020",
+     "subject_bn": "জীবন বিজ্ঞান",
+     "subject": "life-science",
+     "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
+     "via": "direct user-supplied page",
+     "download_url": "https://drive.google.com/file/d/17IM_iZzbv5PqH61ketSHVLS22SjxkD_0/view?usp=sharing",
+     "drive_file_id": "17IM_iZzbv5PqH61ketSHVLS22SjxkD_0"
+    }
+   ]
+  },
+  {
+   "year": "2020",
+   "subject": "mathematics",
+   "subject_bn": "অঙ্ক",
+   "path": "sources/class-10/pyq/2020/mathematics/madhyamik-2020-mathematics.pdf",
+   "original_filename": "Math Madhyamik Question Paper 2020.pdf",
+   "size_bytes": 3931828,
+   "sha256": "03cbace82ddeabd6d75c3347d1275425be161353410a7f2b04a83919a87b0cb0",
+   "pages": 16,
+   "occurrences": [
+    {
+     "year": "2020",
+     "subject_bn": "অঙ্ক",
+     "subject": "mathematics",
+     "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1v0MX-wxfncetwiCb2Z8ScILLqOccm8Ex/view?usp=sharing",
+     "drive_file_id": "1v0MX-wxfncetwiCb2Z8ScILLqOccm8Ex"
+    },
+    {
+     "year": "2020",
+     "subject_bn": "অঙ্ক",
+     "subject": "mathematics",
+     "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
+     "via": "direct user-supplied page",
+     "download_url": "https://drive.google.com/file/d/1v0MX-wxfncetwiCb2Z8ScILLqOccm8Ex/view?usp=sharing",
+     "drive_file_id": "1v0MX-wxfncetwiCb2Z8ScILLqOccm8Ex"
+    }
+   ]
+  },
+  {
+   "year": "2020",
+   "subject": "physical-science",
+   "subject_bn": "ভৌত বিজ্ঞান",
+   "path": "sources/class-10/pyq/2020/physical-science/madhyamik-2020-physical-science.pdf",
+   "original_filename": "Physical Sc Madhyamik Question Paper 2020.pdf",
+   "size_bytes": 3321448,
+   "sha256": "d086f93d569a0e91a34549ebac021339a3b180f44e88d3313b66ca2a59a62b26",
+   "pages": 16,
+   "occurrences": [
+    {
+     "year": "2020",
+     "subject_bn": "ভৌত বিজ্ঞান",
+     "subject": "physical-science",
+     "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1cDDoaxAp4hoPiCfn2VLzF_cHhjqgN4ch/view?usp=sharing",
+     "drive_file_id": "1cDDoaxAp4hoPiCfn2VLzF_cHhjqgN4ch"
+    },
+    {
+     "year": "2020",
+     "subject_bn": "ভৌত বিজ্ঞান",
+     "subject": "physical-science",
+     "source_page": "https://www.kolom.in/2020/02/WB-Madhyamik-Question-Paper-2020-PDF-Download.html",
+     "via": "direct user-supplied page",
+     "download_url": "https://drive.google.com/file/d/1cDDoaxAp4hoPiCfn2VLzF_cHhjqgN4ch/view?usp=sharing",
+     "drive_file_id": "1cDDoaxAp4hoPiCfn2VLzF_cHhjqgN4ch"
+    }
+   ]
+  },
+  {
+   "year": "2022",
+   "subject": "bengali",
+   "subject_bn": "বাংলা",
+   "path": "sources/class-10/pyq/2022/bengali/madhyamik-2022-bengali.pdf",
+   "original_filename": "Madhyamik Bengali Question Paper 2022.pdf",
+   "size_bytes": 3145504,
+   "sha256": "be52ceb87b6c31fc83a7e3beed8103dd6e075ff80d7d3fc7d2edbe68ea214256",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2022",
+     "subject_bn": "বাংলা",
+     "subject": "bengali",
+     "source_page": "https://www.kolom.in/2022/03/2022-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1SUqSDsOkyxVxC_tZmM8smmMW4HrwDHZV/view?usp=sharing",
+     "drive_file_id": "1SUqSDsOkyxVxC_tZmM8smmMW4HrwDHZV"
+    }
+   ]
+  },
+  {
+   "year": "2022",
+   "subject": "english",
+   "subject_bn": "ইংরেজি",
+   "path": "sources/class-10/pyq/2022/english/madhyamik-2022-english.pdf",
+   "original_filename": "Madhyamik English Question Paper 2022.pdf",
+   "size_bytes": 7286139,
+   "sha256": "bb2d78f5d8c642d38f91daf82f5ba10649a9df1443feadaafc53a0cca2542693",
+   "pages": 14,
+   "occurrences": [
+    {
+     "year": "2022",
+     "subject_bn": "ইংরেজি",
+     "subject": "english",
+     "source_page": "https://www.kolom.in/2022/03/2022-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1O0ulxPT2MQ4OPqUeYyE3A7mfrWNQDvO2/view?usp=sharing",
+     "drive_file_id": "1O0ulxPT2MQ4OPqUeYyE3A7mfrWNQDvO2"
+    }
+   ]
+  },
+  {
+   "year": "2022",
+   "subject": "geography",
+   "subject_bn": "ভূগোল",
+   "path": "sources/class-10/pyq/2022/geography/madhyamik-2022-geography.pdf",
+   "original_filename": "Madhyamik Geography Question Paper 2022.pdf",
+   "size_bytes": 3349645,
+   "sha256": "36f8106f38501fa1c0c091f70367e11249b8ae36bb055816bae4bf9c7b9fb9fb",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2022",
+     "subject_bn": "ভূগোল",
+     "subject": "geography",
+     "source_page": "https://www.kolom.in/2022/03/2022-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1bUkLDnBZgk55KtlTddTKa5pILBJEaxh3/view?usp=sharing",
+     "drive_file_id": "1bUkLDnBZgk55KtlTddTKa5pILBJEaxh3"
+    }
+   ]
+  },
+  {
+   "year": "2022",
+   "subject": "history",
+   "subject_bn": "ইতিহাস",
+   "path": "sources/class-10/pyq/2022/history/madhyamik-2022-history.pdf",
+   "original_filename": "Madhyamik History Question Paper 2022.pdf",
+   "size_bytes": 3933917,
+   "sha256": "852846d69a5a212dbad0ee7ad49a9de7d6bbd9a67b06e08f2f8afd5a559d1647",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2022",
+     "subject_bn": "ইতিহাস",
+     "subject": "history",
+     "source_page": "https://www.kolom.in/2022/03/2022-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/12Yd8q3S24BYPnBDBAFOtZJP_9Wa187gM/view?usp=sharing",
+     "drive_file_id": "12Yd8q3S24BYPnBDBAFOtZJP_9Wa187gM"
+    }
+   ]
+  },
+  {
+   "year": "2022",
+   "subject": "life-science",
+   "subject_bn": "জীবন বিজ্ঞান",
+   "path": "sources/class-10/pyq/2022/life-science/madhyamik-2022-life-science.pdf",
+   "original_filename": "Madhyamik Life Science Question Paper 2022.pdf",
+   "size_bytes": 5677427,
+   "sha256": "9206086debe2c9937f493cbf9b1307f1f3669cfed5062dcdb40f53441c5ab1dc",
+   "pages": 16,
+   "occurrences": [
+    {
+     "year": "2022",
+     "subject_bn": "জীবন বিজ্ঞান",
+     "subject": "life-science",
+     "source_page": "https://www.kolom.in/2022/03/2022-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/13i8NTeCX8odr_TI3hFcARlpysT0VwEd5/view?usp=sharing",
+     "drive_file_id": "13i8NTeCX8odr_TI3hFcARlpysT0VwEd5"
+    }
+   ]
+  },
+  {
+   "year": "2022",
+   "subject": "mathematics",
+   "subject_bn": "অঙ্ক",
+   "path": "sources/class-10/pyq/2022/mathematics/madhyamik-2022-mathematics.pdf",
+   "original_filename": "Madhyamik Math Question Paper 2022.pdf",
+   "size_bytes": 2807141,
+   "sha256": "24cefa14dfe2474f68e90d6ba52d30a90443c840fe3d7f9cddcdb7e73b5d0b90",
+   "pages": 7,
+   "occurrences": [
+    {
+     "year": "2022",
+     "subject_bn": "অঙ্ক",
+     "subject": "mathematics",
+     "source_page": "https://www.kolom.in/2022/03/2022-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1VIEIN2qCHjukDjQRN8muwBpELR8u5vnn/view?usp=sharing",
+     "drive_file_id": "1VIEIN2qCHjukDjQRN8muwBpELR8u5vnn"
+    }
+   ]
+  },
+  {
+   "year": "2022",
+   "subject": "physical-science",
+   "subject_bn": "ভৌত বিজ্ঞান",
+   "path": "sources/class-10/pyq/2022/physical-science/madhyamik-2022-physical-science.pdf",
+   "original_filename": "Madhyamik Physical Science Question Paper 2022.pdf",
+   "size_bytes": 2580456,
+   "sha256": "3f6fe83c024d75d32bd6af10a96c24c4223994665bec434b60a9b15325d79917",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2022",
+     "subject_bn": "ভৌত বিজ্ঞান",
+     "subject": "physical-science",
+     "source_page": "https://www.kolom.in/2022/03/2022-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/12xM3lxmjD5XT11N2vkLilmAgd6LYD3qr/view?usp=sharing",
+     "drive_file_id": "12xM3lxmjD5XT11N2vkLilmAgd6LYD3qr"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "subject": "bengali",
+   "subject_bn": "বাংলা",
+   "path": "sources/class-10/pyq/2023/bengali/madhyamik-2023-bengali.pdf",
+   "original_filename": "Madhyamik Bengali Question Paper 2023.pdf",
+   "size_bytes": 2001977,
+   "sha256": "ed66d1d3aa841269103ad79ec4f0b20714aa9eb46cb859b0653f4c9691f71a44",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2023",
+     "subject_bn": "বাংলা",
+     "subject": "bengali",
+     "source_page": "https://www.kolom.in/2023/03/2023-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/178s115hVOK-Jk4U9A9jwAtqtz4GNf0s1/view?usp=sharing",
+     "drive_file_id": "178s115hVOK-Jk4U9A9jwAtqtz4GNf0s1"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "subject": "english",
+   "subject_bn": "ইংরেজি",
+   "path": "sources/class-10/pyq/2023/english/madhyamik-2023-english.pdf",
+   "original_filename": "Madhyamik English Question Paper 2023.pdf",
+   "size_bytes": 1376912,
+   "sha256": "87cbe6926b24a61b39a9a92cbc70900034b039c320b3ff36c80cbf9d4dab5ce9",
+   "pages": 13,
+   "occurrences": [
+    {
+     "year": "2023",
+     "subject_bn": "ইংরেজি",
+     "subject": "english",
+     "source_page": "https://www.kolom.in/2023/03/2023-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/14ZdpK2BDPLSdTCiRwlsADLtvZndR0qPr/view?usp=sharing",
+     "drive_file_id": "14ZdpK2BDPLSdTCiRwlsADLtvZndR0qPr"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "subject": "geography",
+   "subject_bn": "ভূগোল",
+   "path": "sources/class-10/pyq/2023/geography/madhyamik-2023-geography.pdf",
+   "original_filename": "Madhyamik Geography Question Paper 2023.pdf",
+   "size_bytes": 1155815,
+   "sha256": "effb7863aef701d4d083f8fcd2144a12a95b1ab25b964c1f8dbf6691110f0c64",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2023",
+     "subject_bn": "ভূগোল",
+     "subject": "geography",
+     "source_page": "https://www.kolom.in/2023/03/2023-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1xwnl9iYEEfbPBgLJR862A_c9qnPzFjZt/view?usp=sharing",
+     "drive_file_id": "1xwnl9iYEEfbPBgLJR862A_c9qnPzFjZt"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "subject": "history",
+   "subject_bn": "ইতিহাস",
+   "path": "sources/class-10/pyq/2023/history/madhyamik-2023-history.pdf",
+   "original_filename": "Madhyamik History Question Paper 2023.pdf",
+   "size_bytes": 1200675,
+   "sha256": "bd8eb622828e7ae69233d966458c9e7421a7d814c1a7ed33451f3593f5c76d6a",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2023",
+     "subject_bn": "ইতিহাস",
+     "subject": "history",
+     "source_page": "https://www.kolom.in/2023/03/2023-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1MfsoWAs07JtZAxtP-2DJQ-AfCSSt8uNR/view?usp=sharing",
+     "drive_file_id": "1MfsoWAs07JtZAxtP-2DJQ-AfCSSt8uNR"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "subject": "life-science",
+   "subject_bn": "জীবন বিজ্ঞান",
+   "path": "sources/class-10/pyq/2023/life-science/madhyamik-2023-life-science.pdf",
+   "original_filename": "Madhyamik Life Science Question Paper 2023.pdf",
+   "size_bytes": 1495219,
+   "sha256": "655e062e63124f379ef839ad7181a9b6c2bdebfb93a60a362d2388eeccc2a7f0",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2023",
+     "subject_bn": "জীবন বিজ্ঞান",
+     "subject": "life-science",
+     "source_page": "https://www.kolom.in/2023/03/2023-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1HAcDLmCCEBnjO0aoFnG6K2YU4zgUtz7N/view?usp=sharing",
+     "drive_file_id": "1HAcDLmCCEBnjO0aoFnG6K2YU4zgUtz7N"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "subject": "mathematics",
+   "subject_bn": "অঙ্ক",
+   "path": "sources/class-10/pyq/2023/mathematics/madhyamik-2023-mathematics.pdf",
+   "original_filename": "Madhyamik Math Question Paper 2023.pdf",
+   "size_bytes": 1299985,
+   "sha256": "9c22700bf5de133efebec9cebaa193ada9654339cbed64b997f30a4cbf107959",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2023",
+     "subject_bn": "অঙ্ক",
+     "subject": "mathematics",
+     "source_page": "https://www.kolom.in/2023/03/2023-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/195ddbe6xFAYKSJIHuGEt86unItKoKUma/view?usp=sharing",
+     "drive_file_id": "195ddbe6xFAYKSJIHuGEt86unItKoKUma"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "subject": "physical-science",
+   "subject_bn": "ভৌত বিজ্ঞান",
+   "path": "sources/class-10/pyq/2023/physical-science/madhyamik-2023-physical-science.pdf",
+   "original_filename": "Madhyamik Physical Science Question Paper 2023.pdf",
+   "size_bytes": 957912,
+   "sha256": "26b6c9a883da91d159ef69a7afa47275825e2f78b293e21ef06eec141887b975",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2023",
+     "subject_bn": "ভৌত বিজ্ঞান",
+     "subject": "physical-science",
+     "source_page": "https://www.kolom.in/2023/03/2023-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1mxsDXycQFX5v0S0cZz_Nst2FQyMB8gKw/view?usp=sharing",
+     "drive_file_id": "1mxsDXycQFX5v0S0cZz_Nst2FQyMB8gKw"
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "subject": "all-subjects",
+   "subject_bn": "সমস্ত বিষয়",
+   "path": "sources/class-10/pyq/2024/all-subjects/madhyamik-2024-all-subjects.pdf",
+   "original_filename": "WB Madhyamik Question Paper 2024.pdf",
+   "size_bytes": 27102721,
+   "sha256": "55520a5f5e0a5e4a72bddffc6d84e6f411c4f4340b9fec9b0b71ca731458ce0b",
+   "pages": 60,
+   "occurrences": [
+    {
+     "year": "2024",
+     "subject_bn": "সমস্ত বিষয়",
+     "subject": "all-subjects",
+     "source_page": "https://www.kolom.in/2024/02/2024-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/159xw1UakYpYUFluLZxYiDO7L7bg-L6Pd/view?usp=sharing",
+     "drive_file_id": "159xw1UakYpYUFluLZxYiDO7L7bg-L6Pd"
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "subject": "bengali",
+   "subject_bn": "বাংলা",
+   "path": "sources/class-10/pyq/2024/bengali/madhyamik-2024-bengali.pdf",
+   "original_filename": "WB Madhyamik Bengali Question Paper 2024.pdf",
+   "size_bytes": 2984012,
+   "sha256": "fe7fd9cd82c12b005d014ee0a00f1446faa93ab8d6cad54caf0d634cd0b962d1",
+   "pages": 7,
+   "occurrences": [
+    {
+     "year": "2024",
+     "subject_bn": "বাংলা",
+     "subject": "bengali",
+     "source_page": "https://www.kolom.in/2024/02/2024-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/14AtNLcXu5gSe3j2YspgC36S2alwD1ptD/view?usp=sharing",
+     "drive_file_id": "14AtNLcXu5gSe3j2YspgC36S2alwD1ptD"
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "subject": "english",
+   "subject_bn": "ইংরেজি",
+   "path": "sources/class-10/pyq/2024/english/madhyamik-2024-english.pdf",
+   "original_filename": "WB Madhyamik English Question Paper 2024.pdf",
+   "size_bytes": 3663108,
+   "sha256": "1f328b6b9df77b219a6b231ca58bd7c5eaa3f5693126258e3e59f0557dab0d8e",
+   "pages": 13,
+   "occurrences": [
+    {
+     "year": "2024",
+     "subject_bn": "ইংরেজি",
+     "subject": "english",
+     "source_page": "https://www.kolom.in/2024/02/2024-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/122ERpmaiF0fCUlA-go_LtuVi_EPWXIjp/view?usp=sharing",
+     "drive_file_id": "122ERpmaiF0fCUlA-go_LtuVi_EPWXIjp"
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "subject": "geography",
+   "subject_bn": "ভূগোল",
+   "path": "sources/class-10/pyq/2024/geography/madhyamik-2024-geography.pdf",
+   "original_filename": "Geography Madhyamik Question Paper 2024.pdf",
+   "size_bytes": 3799345,
+   "sha256": "595bb941fbf636f33cc245db82ecd55157cc46b5526f38235ed4bacf7580e675",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2024",
+     "subject_bn": "ভূগোল",
+     "subject": "geography",
+     "source_page": "https://www.kolom.in/2024/02/2024-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1L96tRcPzP2XkDW-jr4ePtJsKKGZhxBDz/view?usp=sharing",
+     "drive_file_id": "1L96tRcPzP2XkDW-jr4ePtJsKKGZhxBDz"
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "subject": "history",
+   "subject_bn": "ইতিহাস",
+   "path": "sources/class-10/pyq/2024/history/madhyamik-2024-history.pdf",
+   "original_filename": "History Madhyamik Question Paper 2024.pdf",
+   "size_bytes": 4073058,
+   "sha256": "496556e110acc61e1584b1e4c70940f2b03ffe7e179dd0d77a5b6274123ae644",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2024",
+     "subject_bn": "ইতিহাস",
+     "subject": "history",
+     "source_page": "https://www.kolom.in/2024/02/2024-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1YiUDEAufMaP6Ke5B-SJdI6m9yLABqaQw/view?usp=sharing",
+     "drive_file_id": "1YiUDEAufMaP6Ke5B-SJdI6m9yLABqaQw"
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "subject": "life-science",
+   "subject_bn": "জীবন বিজ্ঞান",
+   "path": "sources/class-10/pyq/2024/life-science/madhyamik-2024-life-science.pdf",
+   "original_filename": "Madhyamik Life Science Question Paper 2024.pdf",
+   "size_bytes": 5078589,
+   "sha256": "b3a3147b099515a57022180669494a4f3d4e73561676be608b409c921db3e1e6",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2024",
+     "subject_bn": "জীবন বিজ্ঞান",
+     "subject": "life-science",
+     "source_page": "https://www.kolom.in/2024/02/2024-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1M4okPyr5MxzH9hl1I--mq8vyRZzJTEPt/view?usp=sharing",
+     "drive_file_id": "1M4okPyr5MxzH9hl1I--mq8vyRZzJTEPt"
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "subject": "mathematics",
+   "subject_bn": "অঙ্ক",
+   "path": "sources/class-10/pyq/2024/mathematics/madhyamik-2024-mathematics.pdf",
+   "original_filename": "Mathematics Madhyamik Question Paper 2024.pdf",
+   "size_bytes": 3836246,
+   "sha256": "df33796ed8886b76d42e6bda615a2dba9197d77eb08c32500348f3984e25d0d0",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2024",
+     "subject_bn": "অঙ্ক",
+     "subject": "mathematics",
+     "source_page": "https://www.kolom.in/2024/02/2024-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1DRNP7yOtk4Mg0WKu_qqj47RQ3Y7ciK8g/view?usp=sharing",
+     "drive_file_id": "1DRNP7yOtk4Mg0WKu_qqj47RQ3Y7ciK8g"
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "subject": "physical-science",
+   "subject_bn": "ভৌত বিজ্ঞান",
+   "path": "sources/class-10/pyq/2024/physical-science/madhyamik-2024-physical-science.pdf",
+   "original_filename": "Madhyamik Physical Science Question Paper 2024.pdf",
+   "size_bytes": 3883567,
+   "sha256": "9bcc97888f94638b38cf682c939647dfad8557db9f407defeba2f1e686f8f507",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2024",
+     "subject_bn": "ভৌত বিজ্ঞান",
+     "subject": "physical-science",
+     "source_page": "https://www.kolom.in/2024/02/2024-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1-Ci2wKyzxBNcOvH3lNo85YRpDLFNxVrn/view?usp=sharing",
+     "drive_file_id": "1-Ci2wKyzxBNcOvH3lNo85YRpDLFNxVrn"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "all-subjects",
+   "subject_bn": "সমস্ত বিষয়",
+   "path": "sources/class-10/pyq/2025/all-subjects/madhyamik-2025-all-subjects.pdf",
+   "original_filename": "WB Madhyamik Question Paper 2025.pdf",
+   "size_bytes": 19742190,
+   "sha256": "17f94b6b7f96efe53b88d77753b3ec07fe8c26c83774c4f7e54d7864b360917f",
+   "pages": 64,
+   "occurrences": [
+    {
+     "year": "2025",
+     "subject_bn": "সমস্ত বিষয়",
+     "subject": "all-subjects",
+     "source_page": "https://www.kolom.in/2025/02/wb-madhyamik-question-paper-2025.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1FepGfsIbJzYtGgr8Sry3XzOUa8YX-Z9Y/view?usp=sharing",
+     "drive_file_id": "1FepGfsIbJzYtGgr8Sry3XzOUa8YX-Z9Y"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "bengali",
+   "subject_bn": "বাংলা",
+   "path": "sources/class-10/pyq/2025/bengali/madhyamik-2025-bengali.pdf",
+   "original_filename": "WB Madhyamik Bengali Question Paper 2025.pdf",
+   "size_bytes": 864564,
+   "sha256": "cd1d12e91628f1d4da05f572f3fb471182089ab8d8881afcc3809f547a7eb327",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2025",
+     "subject_bn": "বাংলা",
+     "subject": "bengali",
+     "source_page": "https://www.kolom.in/2025/02/wb-madhyamik-question-paper-2025.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1hXcD2Qt8cOvitGrPBqC4bEBw9yxrgVmd/view?usp=sharing",
+     "drive_file_id": "1hXcD2Qt8cOvitGrPBqC4bEBw9yxrgVmd"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "english",
+   "subject_bn": "ইংরেজি",
+   "path": "sources/class-10/pyq/2025/english/madhyamik-2025-english.pdf",
+   "original_filename": "WB Madhyamik English Question Paper 2025.pdf",
+   "size_bytes": 1487244,
+   "sha256": "14e43a3b60d81f030d3a46d66eab7d87f8540d9dcef629a20d4a92543d75a3df",
+   "pages": 16,
+   "occurrences": [
+    {
+     "year": "2025",
+     "subject_bn": "ইংরেজি",
+     "subject": "english",
+     "source_page": "https://www.kolom.in/2025/02/wb-madhyamik-question-paper-2025.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1H1fRLgMiH0OcdXrC19-ZDJ56qvhsQW8Q/view?usp=sharing",
+     "drive_file_id": "1H1fRLgMiH0OcdXrC19-ZDJ56qvhsQW8Q"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "geography",
+   "subject_bn": "ভূগোল",
+   "path": "sources/class-10/pyq/2025/geography/madhyamik-2025-geography.pdf",
+   "original_filename": "WB Madhyamik Geography Question Paper 2025.pdf",
+   "size_bytes": 2704187,
+   "sha256": "68fc75c98f3c17dcbb3026c93ed40f6249938d638081eabdc71bee251bf797c8",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2025",
+     "subject_bn": "ভূগোল",
+     "subject": "geography",
+     "source_page": "https://www.kolom.in/2025/02/wb-madhyamik-question-paper-2025.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1aAKjIiWRW16FV4g_b81OaYiaH_0dRPOn/view?usp=sharing",
+     "drive_file_id": "1aAKjIiWRW16FV4g_b81OaYiaH_0dRPOn"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "history",
+   "subject_bn": "ইতিহাস",
+   "path": "sources/class-10/pyq/2025/history/madhyamik-2025-history.pdf",
+   "original_filename": "WB Madhyamik History Question Paper 2025.pdf",
+   "size_bytes": 4012944,
+   "sha256": "1435d3a099b467543ecdff77aaed70bdb5dec66c50b96f07460f831eaf16d563",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2025",
+     "subject_bn": "ইতিহাস",
+     "subject": "history",
+     "source_page": "https://www.kolom.in/2025/02/wb-madhyamik-question-paper-2025.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/121oKEoIsO2ivJHxO2fht-ic__M_9FyqW/view?usp=sharing",
+     "drive_file_id": "121oKEoIsO2ivJHxO2fht-ic__M_9FyqW"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "life-science",
+   "subject_bn": "জীবন বিজ্ঞান",
+   "path": "sources/class-10/pyq/2025/life-science/madhyamik-2025-life-science.pdf",
+   "original_filename": "WB Madhyamik Life Science Question Paper 2025.pdf",
+   "size_bytes": 4453453,
+   "sha256": "b208e0be72f73a8862fd51a60567b188a3c6792042d96d48254451e64d69b396",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2025",
+     "subject_bn": "জীবন বিজ্ঞান",
+     "subject": "life-science",
+     "source_page": "https://www.kolom.in/2025/02/wb-madhyamik-question-paper-2025.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/15E8Hx_jUH0CN9mqwrf30bBj0GInKEVzQ/view?usp=sharing",
+     "drive_file_id": "15E8Hx_jUH0CN9mqwrf30bBj0GInKEVzQ"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "mathematics",
+   "subject_bn": "অঙ্ক",
+   "path": "sources/class-10/pyq/2025/mathematics/madhyamik-2025-mathematics.pdf",
+   "original_filename": "WB Madhyamik Mathematics Question Paper 2025.pdf",
+   "size_bytes": 2766373,
+   "sha256": "2839f28f57c5658d0e49341b781da018d146bd7f4194471bb8a21fa3607cb6ea",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2025",
+     "subject_bn": "অঙ্ক",
+     "subject": "mathematics",
+     "source_page": "https://www.kolom.in/2025/02/wb-madhyamik-question-paper-2025.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1Zp2m_5DdngkeaG81HEtA8pGNiZhzLZ7D/view?usp=sharing",
+     "drive_file_id": "1Zp2m_5DdngkeaG81HEtA8pGNiZhzLZ7D"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "physical-science",
+   "subject_bn": "ভৌত বিজ্ঞান",
+   "path": "sources/class-10/pyq/2025/physical-science/madhyamik-2025-physical-science.pdf",
+   "original_filename": "WB Madhyamik Physical Science Question Paper 2025.pdf",
+   "size_bytes": 3422086,
+   "sha256": "1534ebfdfd0a504af2582a3820601cfe01daf8945cdf236b0e10c1ee966232b2",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2025",
+     "subject_bn": "ভৌত বিজ্ঞান",
+     "subject": "physical-science",
+     "source_page": "https://www.kolom.in/2025/02/wb-madhyamik-question-paper-2025.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1GzsO7HAe9LGpCAcyksGtN3u8Bfh8aHxW/view?usp=sharing",
+     "drive_file_id": "1GzsO7HAe9LGpCAcyksGtN3u8Bfh8aHxW"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "all-subjects",
+   "subject_bn": "সমস্ত বিষয়",
+   "path": "sources/class-10/pyq/2026/all-subjects/madhyamik-2026-all-subjects.pdf",
+   "original_filename": "MP Question Paper 2026.pdf",
+   "size_bytes": 14150044,
+   "sha256": "a8f80af49318b1b6e9a3bae392415b2ffaf6875fe5a58cf5aed2fe1ad35190dc",
+   "pages": 61,
+   "occurrences": [
+    {
+     "year": "2026",
+     "subject_bn": "সমস্ত বিষয়",
+     "subject": "all-subjects",
+     "source_page": "https://www.kolom.in/2026/02/2026-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/18NSdeao_j66HzEQnGlZ2FpcXEN5kWx9X/view?usp=sharing",
+     "drive_file_id": "18NSdeao_j66HzEQnGlZ2FpcXEN5kWx9X"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "bengali",
+   "subject_bn": "বাংলা",
+   "path": "sources/class-10/pyq/2026/bengali/madhyamik-2026-bengali.pdf",
+   "original_filename": "WB Madhyamik Bengali Question Paper 2026.pdf",
+   "size_bytes": 1326082,
+   "sha256": "3396e92369e45fbf3bc5d9d5ca78f6b006470c2a1940abd10cc0d5c113f064ac",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2026",
+     "subject_bn": "বাংলা",
+     "subject": "bengali",
+     "source_page": "https://www.kolom.in/2026/02/2026-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1zsGBk1GSdauNVbHMWnTPhl0YJGBlQjD5/view?usp=sharing",
+     "drive_file_id": "1zsGBk1GSdauNVbHMWnTPhl0YJGBlQjD5"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "english",
+   "subject_bn": "ইংরেজি",
+   "path": "sources/class-10/pyq/2026/english/madhyamik-2026-english.pdf",
+   "original_filename": "WB Madhyamik English Question Paper 2026.pdf",
+   "size_bytes": 4108155,
+   "sha256": "97d6f90a89f348bcf20c48a4d6ea2b48e4ee5625b8954dd9ae9d38000e94b020",
+   "pages": 13,
+   "occurrences": [
+    {
+     "year": "2026",
+     "subject_bn": "ইংরেজি",
+     "subject": "english",
+     "source_page": "https://www.kolom.in/2026/02/2026-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1_kAkP01YNCE-KYKU0CnL6Zgd1qI-_Oe3/view?usp=sharing",
+     "drive_file_id": "1_kAkP01YNCE-KYKU0CnL6Zgd1qI-_Oe3"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "geography",
+   "subject_bn": "ভূগোল",
+   "path": "sources/class-10/pyq/2026/geography/madhyamik-2026-geography.pdf",
+   "original_filename": "WB Madhyamik Geography Question Paper 2026.pdf",
+   "size_bytes": 723666,
+   "sha256": "cae02cb0e50c254ea5b602dd4c7ee4cdf2410fa4fd8974dc9e213a2ebfd09b47",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2026",
+     "subject_bn": "ভূগোল",
+     "subject": "geography",
+     "source_page": "https://www.kolom.in/2026/02/2026-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1xtApwSZU7aQ0I85ZY23wUvTEluuw0qix/view?usp=sharing",
+     "drive_file_id": "1xtApwSZU7aQ0I85ZY23wUvTEluuw0qix"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "history",
+   "subject_bn": "ইতিহাস",
+   "path": "sources/class-10/pyq/2026/history/madhyamik-2026-history.pdf",
+   "original_filename": "WB Madhyamik History Question Paper 2026.pdf",
+   "size_bytes": 2564783,
+   "sha256": "1bdc097a5add78555fdce6278445042b9b64a0738751db6072a7b9918e0af274",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2026",
+     "subject_bn": "ইতিহাস",
+     "subject": "history",
+     "source_page": "https://www.kolom.in/2026/02/2026-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1w3AlXIZ2gawoL4YgO2ym2D99ONlXWRCs/view?usp=sharing",
+     "drive_file_id": "1w3AlXIZ2gawoL4YgO2ym2D99ONlXWRCs"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "life-science",
+   "subject_bn": "জীবন বিজ্ঞান",
+   "path": "sources/class-10/pyq/2026/life-science/madhyamik-2026-life-science.pdf",
+   "original_filename": "WB Madhyamik Life Science Question Paper 2026.pdf",
+   "size_bytes": 2350168,
+   "sha256": "40f85edf5490e06fef018e5b54f8f218bff9b5caf873f9002a3f6599d543c1ac",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2026",
+     "subject_bn": "জীবন বিজ্ঞান",
+     "subject": "life-science",
+     "source_page": "https://www.kolom.in/2026/02/2026-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1hm5tt42NOb5YF_Hj26bc_I4AajKqEZvy/view?usp=sharing",
+     "drive_file_id": "1hm5tt42NOb5YF_Hj26bc_I4AajKqEZvy"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "mathematics",
+   "subject_bn": "অঙ্ক",
+   "path": "sources/class-10/pyq/2026/mathematics/madhyamik-2026-mathematics.pdf",
+   "original_filename": "WB Madhyamik Math Question Paper 2026.pdf",
+   "size_bytes": 2607390,
+   "sha256": "396799c02df225078ea5c36880284189fdb2967b656c0d85e7c955bcb31eb025",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2026",
+     "subject_bn": "অঙ্ক",
+     "subject": "mathematics",
+     "source_page": "https://www.kolom.in/2026/02/2026-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1b4ASlrIJ4cIc-QgbNnTRkP_SzuN1P4en/view?usp=sharing",
+     "drive_file_id": "1b4ASlrIJ4cIc-QgbNnTRkP_SzuN1P4en"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "physical-science",
+   "subject_bn": "ভৌত বিজ্ঞান",
+   "path": "sources/class-10/pyq/2026/physical-science/madhyamik-2026-physical-science.pdf",
+   "original_filename": "WB Madhyamik Physical Science Question Paper 2026.pdf",
+   "size_bytes": 533225,
+   "sha256": "ea1c24baa22d5495fe88c065720236ecd101638dde8e621673d3744922e500e3",
+   "pages": 8,
+   "occurrences": [
+    {
+     "year": "2026",
+     "subject_bn": "ভৌত বিজ্ঞান",
+     "subject": "physical-science",
+     "source_page": "https://www.kolom.in/2026/02/2026-pdf-wb-madhyamik-question-paper.html",
+     "via": "https://www.kolom.in/2024/11/wb-madhyamik-previous-year-question.html",
+     "download_url": "https://drive.google.com/file/d/1_bNWoQQSBODT3twb3JlzxREkXgsd56rj/view?usp=sharing",
+     "drive_file_id": "1_bNWoQQSBODT3twb3JlzxREkXgsd56rj"
+    }
+   ]
+  },
+  {
+   "year": "2017-2026",
+   "subject": "bengali",
+   "subject_bn": "বাংলা",
+   "kind": "bundle-2017-2026",
+   "path": "bangalakotha.com/class-10/pyq/2017-2026/bengali/madhyamik-2017-2026-bengali-bundle.pdf",
+   "original_filename": "Bengali-2017-2026-Madhyamik-Question-Papers.pdf",
+   "size_bytes": 2025498,
+   "sha256": "ab580717c24c9eefcdcf70300fc026a6c0b5015cb8e412b0879e742c660c6688",
+   "pages": 45,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Bengali-2017-2026-Madhyamik-Question-Papers.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/bengali-model-question-paper-1-2025-answer/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Bengali-2017-2026-Madhyamik-Question-Papers.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/bengali-model-question-paper-1-2026-answer/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Bengali-2017-2026-Madhyamik-Question-Papers.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2017-2026",
+   "subject": "english",
+   "subject_bn": "ইংরেজি",
+   "kind": "bundle-2017-2026",
+   "path": "bangalakotha.com/class-10/pyq/2017-2026/english/madhyamik-2017-2026-english-bundle.pdf",
+   "original_filename": "English-2017-2026-Madhyamik-Question-Papers.pdf",
+   "size_bytes": 2200638,
+   "sha256": "584dc0b1c26516478c587a8eaedc08907217e80f8a563450deb85d0542c6a243",
+   "pages": 67,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/English-2017-2026-Madhyamik-Question-Papers.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2017-english-question-paper-answer-solved-pdf/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/English-2017-2026-Madhyamik-Question-Papers.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2018-english-question-paper-solved-pdf/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/English-2017-2026-Madhyamik-Question-Papers.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2017-2026",
+   "subject": "geography",
+   "subject_bn": "ভূগোল",
+   "kind": "bundle-2017-2026",
+   "path": "bangalakotha.com/class-10/pyq/2017-2026/geography/madhyamik-2017-2026-geography-bundle.pdf",
+   "original_filename": "Geography-2017-2026-Madhyamik-Question-Papers.pdf",
+   "size_bytes": 2130481,
+   "sha256": "7182ffacd966d2919a152d71a56e811995a29bf316a18a3d4656d6d72eb23448",
+   "pages": 47,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Geography-2017-2026-Madhyamik-Question-Papers.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2025-geography-answer/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Geography-2017-2026-Madhyamik-Question-Papers.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2025-geography-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Geography-2017-2026-Madhyamik-Question-Papers.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2017-2026",
+   "subject": "history",
+   "subject_bn": "ইতিহাস",
+   "kind": "bundle-2017-2026",
+   "path": "bangalakotha.com/class-10/pyq/2017-2026/history/madhyamik-2017-2026-history-bundle.pdf",
+   "original_filename": "History-2017-2026-Madhyamik-Question-Papers.pdf",
+   "size_bytes": 2105865,
+   "sha256": "3d86dd46c614f2306a33d5dc4a47cee3d1c9347b108658561e78457f299560f9",
+   "pages": 45,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/History-2017-2026-Madhyamik-Question-Papers.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/question-bank-solution/history-question-bank-solution/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/History-2017-2026-Madhyamik-Question-Papers.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/history-model-question-paper-1-2026-answer/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/History-2017-2026-Madhyamik-Question-Papers.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2017-2026",
+   "subject": "life-science",
+   "subject_bn": "জীবনবিজ্ঞান",
+   "kind": "bundle-2017-2026",
+   "path": "bangalakotha.com/class-10/pyq/2017-2026/life-science/madhyamik-2017-2026-life-science-bundle.pdf",
+   "original_filename": "Life-Science-2017-2026-Madhyamik-Question-Papers.pdf",
+   "size_bytes": 2859189,
+   "sha256": "b6e840507cdef5794a2aae92f7619e1efdae4c487c37e01808118539e08465dc",
+   "pages": 46,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Life-Science-2017-2026-Madhyamik-Question-Papers.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2019-life-science-answer/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Life-Science-2017-2026-Madhyamik-Question-Papers.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2020-life-science-answer/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Life-Science-2017-2026-Madhyamik-Question-Papers.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "history",
+   "subject_bn": "ইতিহাস",
+   "kind": "english-version-watermark",
+   "path": "bangalakotha.com/class-10/pyq/2026/history/madhyamik-2026-history-english-version-watermark.pdf",
+   "original_filename": "MADHYMICK-HISTORY-QUESTION-English-Version_watermark.pdf",
+   "size_bytes": 6772211,
+   "sha256": "65bd80ca82ff0a869f0deabf3ee02cfcfcd627c4141d3ef042d95fdeef7e9964",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2026-history-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/MADHYMICK-HISTORY-QUESTION-English-Version_watermark.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "history",
+   "subject_bn": "ইতিহাস",
+   "kind": "bengali-version-watermark",
+   "path": "bangalakotha.com/class-10/pyq/2026/history/madhyamik-2026-history-bengali-version-watermark.pdf",
+   "original_filename": "MADHYMICK-HISTORY-QUESTION_watermark.pdf",
+   "size_bytes": 5996139,
+   "sha256": "2b1074f779879721321d32c8b7351a3644177f5146c14e541d27a482620aaf88",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2026-history-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/MADHYMICK-HISTORY-QUESTION_watermark.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2017-2026",
+   "subject": "all-subjects",
+   "subject_bn": "সব বিষয়",
+   "kind": "bundle-2017-2026",
+   "path": "bangalakotha.com/class-10/pyq/2017-2026/all-subjects/madhyamik-2017-2026-all-subjects-bundle.pdf",
+   "original_filename": "Madhyamik-2017-2026-All-Subjects-Question-Papers.pdf",
+   "size_bytes": 12246522,
+   "sha256": "f2b4abf22dd652d86f4c87479ddb875747318b60e40f8a4b83fc70fbcb4521b5",
+   "pages": 338,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2017-2026-All-Subjects-Question-Papers.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "english",
+   "subject_bn": "ইংরেজি",
+   "kind": "low-quality-scan",
+   "path": "bangalakotha.com/class-10/pyq/2025/english/madhyamik-2025-english-low-quality-scan.pdf",
+   "original_filename": "Madhyamik-2025-English-Question-Paper-Low-Quality-PDF.pdf",
+   "size_bytes": 3294084,
+   "sha256": "43989ace18774e7d13e18df0c51865ead610d0d7fd701ed308ac9525829c51c6",
+   "pages": 13,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2025-english-question-paper/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-English-Question-Paper-Low-Quality-PDF.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "geography",
+   "subject_bn": "ভূগোল",
+   "kind": "bengali-version",
+   "path": "bangalakotha.com/class-10/pyq/2025/geography/madhyamik-2025-geography-bengali-version.pdf",
+   "original_filename": "Madhyamik-2025-Geography-Question-Paper-Bengali-Version-PDF.pdf",
+   "size_bytes": 1380101,
+   "sha256": "43ebde44a7e6a27e1ba60b826f47e1e3e00a2a5863b4119085a85bc9ec3da3b3",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/question-paper/geography/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-Geography-Question-Paper-Bengali-Version-PDF.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2025-geography-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-Geography-Question-Paper-Bengali-Version-PDF.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-question-paper-2025-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-Geography-Question-Paper-Bengali-Version-PDF.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "geography",
+   "subject_bn": "ভূগোল",
+   "kind": "english-version",
+   "path": "bangalakotha.com/class-10/pyq/2025/geography/madhyamik-2025-geography-english-version.pdf",
+   "original_filename": "Madhyamik-2025-Geography-Question-Paper-English-Version-PDF.pdf",
+   "size_bytes": 1378208,
+   "sha256": "f351b03a73fc1665ac4d78691bce27c66ddda0aa9fd104019885fedc6bc390d1",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2025-geography-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-Geography-Question-Paper-English-Version-PDF.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-question-paper-2025-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-Geography-Question-Paper-English-Version-PDF.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "history",
+   "subject_bn": "ইতিহাস",
+   "kind": "bengali-version",
+   "path": "bangalakotha.com/class-10/pyq/2025/history/madhyamik-2025-history-bengali-version.pdf",
+   "original_filename": "Madhyamik-2025-History-Question-Paper-Bengali-Version-PDF.pdf",
+   "size_bytes": 1409712,
+   "sha256": "23e620fd4e1981e28f8452752997de422652c7047ca487a6339fe3a50c3b83fe",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2025-history-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-History-Question-Paper-Bengali-Version-PDF.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-question-paper-2025-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-History-Question-Paper-Bengali-Version-PDF.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "history",
+   "subject_bn": "ইতিহাস",
+   "kind": "english-version",
+   "path": "bangalakotha.com/class-10/pyq/2025/history/madhyamik-2025-history-english-version.pdf",
+   "original_filename": "Madhyamik-2025-History-Question-Paper-English-Version-PDF.pdf",
+   "size_bytes": 1374594,
+   "sha256": "353a9df032d2ad744d334f81bc419ea4d4faa8d6b165a4c4ecc3090eb4a5a781",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2025-history-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-History-Question-Paper-English-Version-PDF.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-question-paper-2025-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-History-Question-Paper-English-Version-PDF.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "life-science",
+   "subject_bn": "জীবনবিজ্ঞান",
+   "kind": "bengali-version",
+   "path": "bangalakotha.com/class-10/pyq/2025/life-science/madhyamik-2025-life-science-bengali-version.pdf",
+   "original_filename": "Madhyamik-2025-Life-Science-Question-Paper-Bengali-Version-PDF.pdf",
+   "size_bytes": 1728081,
+   "sha256": "c4e018daa3bdb6c38a7032c5d39443a20410f63c63326212654393607a2200ed",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/question-paper/life-science/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-Life-Science-Question-Paper-Bengali-Version-PDF.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2025-life-science-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-Life-Science-Question-Paper-Bengali-Version-PDF.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-question-paper-2025-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-Life-Science-Question-Paper-Bengali-Version-PDF.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "life-science",
+   "subject_bn": "জীবনবিজ্ঞান",
+   "kind": "english-version",
+   "path": "bangalakotha.com/class-10/pyq/2025/life-science/madhyamik-2025-life-science-english-version.pdf",
+   "original_filename": "Madhyamik-2025-Life-Science-Question-Paper-English-Version-PDF.pdf",
+   "size_bytes": 1663889,
+   "sha256": "2421cabdfa14f2b0d4ce0cab82807ecd59522c53a9b4d63c0bf8ccf0ec5aa6d2",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2025-life-science-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-Life-Science-Question-Paper-English-Version-PDF.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-question-paper-2025-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-Life-Science-Question-Paper-English-Version-PDF.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "mathematics",
+   "subject_bn": "গণিত",
+   "kind": "bengali-version",
+   "path": "bangalakotha.com/class-10/pyq/2025/mathematics/madhyamik-2025-mathematics-bengali-version.pdf",
+   "original_filename": "Madhyamik-2025-Mathematics-Question-Paper-Bengali-Version.pdf",
+   "size_bytes": 1679030,
+   "sha256": "0fb436e0cf82622894392539a2a4ff71a50fe4030ee111fea3f8dd3ba5bcfa9e",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/question-paper/mathematics/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-Mathematics-Question-Paper-Bengali-Version.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2025-mathematics-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-Mathematics-Question-Paper-Bengali-Version.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-question-paper-2025-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-Mathematics-Question-Paper-Bengali-Version.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "mathematics",
+   "subject_bn": "গণিত",
+   "kind": "english-version",
+   "path": "bangalakotha.com/class-10/pyq/2025/mathematics/madhyamik-2025-mathematics-english-version.pdf",
+   "original_filename": "Madhyamik-2025-Mathematics-Question-Paper-English-Version.pdf",
+   "size_bytes": 1562741,
+   "sha256": "7187849c3b84ed8729dd214c7e23a89f1cc0511643705ebdb7aae44ca9217f09",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2025-mathematics-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-Mathematics-Question-Paper-English-Version.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-question-paper-2025-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-Mathematics-Question-Paper-English-Version.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "physical-science",
+   "subject_bn": "ভৌতবিজ্ঞান",
+   "kind": "bengali-version",
+   "path": "bangalakotha.com/class-10/pyq/2025/physical-science/madhyamik-2025-physical-science-bengali-version.pdf",
+   "original_filename": "Madhyamik-2025-Physical-Science-Question-Paper-Bengali-Version-PDF.pdf",
+   "size_bytes": 1475357,
+   "sha256": "f73461208360c81009e7e614b0684d677d87e1f46b256049a6a5ed81724743a7",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/question-paper/physical-science/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-Physical-Science-Question-Paper-Bengali-Version-PDF.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2025-physical-science-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-Physical-Science-Question-Paper-Bengali-Version-PDF.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-question-paper-2025-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-Physical-Science-Question-Paper-Bengali-Version-PDF.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "physical-science",
+   "subject_bn": "ভৌতবিজ্ঞান",
+   "kind": "english-version",
+   "path": "bangalakotha.com/class-10/pyq/2025/physical-science/madhyamik-2025-physical-science-english-version.pdf",
+   "original_filename": "Madhyamik-2025-Physical-Science-Question-Paper-English-Version-PDF.pdf",
+   "size_bytes": 1448215,
+   "sha256": "53af8725c1d26fecd4ca9313901d90921a8f71566ff4eba12cd042aab0dabeb5",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2025-physical-science-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-Physical-Science-Question-Paper-English-Version-PDF.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-question-paper-2025-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-2025-Physical-Science-Question-Paper-English-Version-PDF.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "all-subjects",
+   "subject_bn": "সব বিষয়",
+   "kind": "all-subjects",
+   "path": "bangalakotha.com/class-10/pyq/2025/all-subjects/madhyamik-2025-all-subjects-mqp.pdf",
+   "original_filename": "Madhyamik-Question-Paper-2025-PDF-All-Subject.pdf",
+   "size_bytes": 12613840,
+   "sha256": "883619a915993d308df959d0516f3411597b7da6d0cbcb8ba6f05da9760d3eb6",
+   "pages": 61,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-question-paper-2025-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-Question-Paper-2025-PDF-All-Subject.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/question-paper/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-Question-Paper-2025-PDF-All-Subject.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/question-papers/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Madhyamik-Question-Paper-2025-PDF-All-Subject.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2017-2026",
+   "subject": "mathematics",
+   "subject_bn": "গণিত",
+   "kind": "bundle-2017-2026",
+   "path": "bangalakotha.com/class-10/pyq/2017-2026/mathematics/madhyamik-2017-2026-mathematics-bundle.pdf",
+   "original_filename": "Mathematics-2017-2026-Madhyamik-Question-Papers.pdf",
+   "size_bytes": 2127253,
+   "sha256": "634bfda9dbd1ae9b20d7a888bec9652a8b7feea9adcb845f4f63f874478cba40",
+   "pages": 41,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Mathematics-2017-2026-Madhyamik-Question-Papers.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2025-mathematics-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Mathematics-2017-2026-Madhyamik-Question-Papers.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2026-mathematics-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Mathematics-2017-2026-Madhyamik-Question-Papers.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2017-2026",
+   "subject": "physical-science",
+   "subject_bn": "ভৌতবিজ্ঞান",
+   "kind": "bundle-2017-2026",
+   "path": "bangalakotha.com/class-10/pyq/2017-2026/physical-science/madhyamik-2017-2026-physical-science-bundle.pdf",
+   "original_filename": "Physical-Science-2017-2026-Madhyamik-Question-Papers.pdf",
+   "size_bytes": 2713793,
+   "sha256": "ad4b88bb2f47820bb74dea8a27c7c0a913199db4ad1878e8f4028c0c030977ef",
+   "pages": 47,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Physical-Science-2017-2026-Madhyamik-Question-Papers.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2025-physical-science-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Physical-Science-2017-2026-Madhyamik-Question-Papers.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2026-physical-science-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/Physical-Science-2017-2026-Madhyamik-Question-Papers.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2017",
+   "subject": "bengali",
+   "subject_bn": "বাংলা",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2017/bengali/madhyamik-2017-bengali-official.pdf",
+   "original_filename": "madhyamik-2017-bengali-official-question-paper-pdf.pdf",
+   "size_bytes": 774582,
+   "sha256": "8c028bae11498aad1f6da9c3bb65ac70ca28fa69a507bb3632188f052aa07b1e",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2017-bengali-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2017-bengali-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/bengali/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2017-bengali-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2017",
+   "subject": "english",
+   "subject_bn": "ইংরেজি",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2017/english/madhyamik-2017-english-official.pdf",
+   "original_filename": "madhyamik-2017-english-official-question-paper-pdf.pdf",
+   "size_bytes": 445322,
+   "sha256": "7ace9ce798b0515edf77f87fe0a371833c6a40f7e58c910cb458804d7ef1fb56",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2017-english-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2017-english-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/english/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2017-english-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2017",
+   "subject": "geography",
+   "subject_bn": "ভূগোল",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2017/geography/madhyamik-2017-geography-official.pdf",
+   "original_filename": "madhyamik-2017-geography-official-question-paper-pdf.pdf",
+   "size_bytes": 797991,
+   "sha256": "1f31aa391cd9405d3f5923b9468f058cf9cca697ba53373ae667c7f44613699b",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2017-geography-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2017",
+   "subject": "history",
+   "subject_bn": "ইতিহাস",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2017/history/madhyamik-2017-history-official.pdf",
+   "original_filename": "madhyamik-2017-history-official-question-paper-pdf.pdf",
+   "size_bytes": 905208,
+   "sha256": "f74e061b2ad5727c1d5e7d893fd5f608b06d306124bc3e35c7615885fc83e177",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2017-history-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2017-history-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/history/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2017-history-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2017",
+   "subject": "life-science",
+   "subject_bn": "জীবনবিজ্ঞান",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2017/life-science/madhyamik-2017-life-science-official.pdf",
+   "original_filename": "madhyamik-2017-life-science-official-question-paper-pdf.pdf",
+   "size_bytes": 962292,
+   "sha256": "fd398cd1c104f7e9c88d4e4465a723d4ae75ac862616cfb9cdec6af80732817f",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2017-life-science-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2017",
+   "subject": "mathematics",
+   "subject_bn": "গণিত",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2017/mathematics/madhyamik-2017-mathematics-official.pdf",
+   "original_filename": "madhyamik-2017-mathematics-official-question-paper-pdf.pdf",
+   "size_bytes": 698146,
+   "sha256": "f1d893f462194ec06cad339d2e8f09a587f5acf88817ada4da20194fac00e02b",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2017-mathematics-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2017",
+   "subject": "physical-science",
+   "subject_bn": "ভৌতবিজ্ঞান",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2017/physical-science/madhyamik-2017-physical-science-official.pdf",
+   "original_filename": "madhyamik-2017-physical-science-official-question-paper-pdf.pdf",
+   "size_bytes": 831739,
+   "sha256": "335cba27d00929809838133df6928a15e2306423c30b21fd3035e570e4afdcf2",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2017-physical-science-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2018",
+   "subject": "bengali",
+   "subject_bn": "বাংলা",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2018/bengali/madhyamik-2018-bengali-official.pdf",
+   "original_filename": "madhyamik-2018-bengali-official-question-paper-pdf.pdf",
+   "size_bytes": 802533,
+   "sha256": "a22f8c3501a8f2b356246863f7302159a1d6f33a9b60160d011eec0d4a741d60",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2018-bengali-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2018-bengali-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/bengali/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2018-bengali-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2018",
+   "subject": "english",
+   "subject_bn": "ইংরেজি",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2018/english/madhyamik-2018-english-official.pdf",
+   "original_filename": "madhyamik-2018-english-official-question-paper-pdf.pdf",
+   "size_bytes": 443789,
+   "sha256": "2940ea147720564db98287e12ec32146b1630c0e1334e20eb64e4f044bd0f648",
+   "pages": 7,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2018-english-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2018-english-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/english/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2018-english-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2018",
+   "subject": "geography",
+   "subject_bn": "ভূগোল",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2018/geography/madhyamik-2018-geography-official.pdf",
+   "original_filename": "madhyamik-2018-geography-official-question-paper-pdf.pdf",
+   "size_bytes": 814002,
+   "sha256": "dcd00950386e7e2d7e11afc4841bcbb368d4081f79627d22ecf346d2ea0c1393",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2018-geography-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2018",
+   "subject": "history",
+   "subject_bn": "ইতিহাস",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2018/history/madhyamik-2018-history-official.pdf",
+   "original_filename": "madhyamik-2018-history-official-question-paper-pdf.pdf",
+   "size_bytes": 923215,
+   "sha256": "7536fd535c2566109587cf0c9ed246860b553e491a524ab4d57928c808d83338",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2018-history-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2018-history-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/history/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2018-history-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2018",
+   "subject": "life-science",
+   "subject_bn": "জীবনবিজ্ঞান",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2018/life-science/madhyamik-2018-life-science-official.pdf",
+   "original_filename": "madhyamik-2018-life-science-official-question-paper-pdf.pdf",
+   "size_bytes": 989312,
+   "sha256": "284845e80740b44b0aa67cc5d5315ae9323b7506d459d425c0b711504bfa5c78",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2018-life-science-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2018",
+   "subject": "mathematics",
+   "subject_bn": "গণিত",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2018/mathematics/madhyamik-2018-mathematics-official.pdf",
+   "original_filename": "madhyamik-2018-mathematics-official-question-paper-pdf.pdf",
+   "size_bytes": 697111,
+   "sha256": "61f0e074d01333276b264a562cef395f1800853d8d8a44cb74bffe670060fcec",
+   "pages": 4,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2018-mathematics-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2018",
+   "subject": "physical-science",
+   "subject_bn": "ভৌতবিজ্ঞান",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2018/physical-science/madhyamik-2018-physical-science-official.pdf",
+   "original_filename": "madhyamik-2018-physical-science-official-question-paper-pdf.pdf",
+   "size_bytes": 855517,
+   "sha256": "92a8e9200253f9082929b6924e381768a93dd4c374cd08016c6f3fe16424c6e8",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2018-physical-science-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2019",
+   "subject": "bengali",
+   "subject_bn": "বাংলা",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2019/bengali/madhyamik-2019-bengali-official.pdf",
+   "original_filename": "madhyamik-2019-bengali-official-question-paper-pdf.pdf",
+   "size_bytes": 796895,
+   "sha256": "fbc1904d36b290618cd1f58166eea91afab2418ddcee0f98429b3a9cbc1a8786",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2019-bengali-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2019-bengali-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/bengali/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2019-bengali-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2019",
+   "subject": "english",
+   "subject_bn": "ইংরেজি",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2019/english/madhyamik-2019-english-official.pdf",
+   "original_filename": "madhyamik-2019-english-official-question-paper-pdf.pdf",
+   "size_bytes": 429712,
+   "sha256": "6b2a88660b4d9be814f0776ae9cab0dd229b8866730a66b079cfa418d0a7513a",
+   "pages": 7,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2019-english-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2019-english-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/english/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2019-english-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2019",
+   "subject": "geography",
+   "subject_bn": "ভূগোল",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2019/geography/madhyamik-2019-geography-official.pdf",
+   "original_filename": "madhyamik-2019-geography-official-question-paper-pdf.pdf",
+   "size_bytes": 829645,
+   "sha256": "e52299eca353ee4262da5c944839f900fdbd5fcb33f68d8f3c7533c6b2609b37",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2019-geography-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2019",
+   "subject": "history",
+   "subject_bn": "ইতিহাস",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2019/history/madhyamik-2019-history-official.pdf",
+   "original_filename": "madhyamik-2019-history-official-question-paper-pdf.pdf",
+   "size_bytes": 893011,
+   "sha256": "353b982b649d20a9eb459584bd9e7ee8683b5accf5b4cd28602bf8df67426526",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2019-history-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2019-history-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/history/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2019-history-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2019",
+   "subject": "life-science",
+   "subject_bn": "জীবনবিজ্ঞান",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2019/life-science/madhyamik-2019-life-science-official.pdf",
+   "original_filename": "madhyamik-2019-life-science-official-question-paper-pdf.pdf",
+   "size_bytes": 986079,
+   "sha256": "842dee6ce3f5141fd513e4e9a7b16a3a02162e98797eb65ff12d94578646f651",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2019-life-science-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2019-life-science-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/life-science-answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2019-life-science-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2019",
+   "subject": "mathematics",
+   "subject_bn": "গণিত",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2019/mathematics/madhyamik-2019-mathematics-official.pdf",
+   "original_filename": "madhyamik-2019-mathematics-official-question-paper-pdf.pdf",
+   "size_bytes": 743202,
+   "sha256": "2fff846f97e4ea8f9d759d50585f7ee9ee2500618b2d9b35b994c3720dc5bd46",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2019-mathematics-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2019",
+   "subject": "physical-science",
+   "subject_bn": "ভৌতবিজ্ঞান",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2019/physical-science/madhyamik-2019-physical-science-official.pdf",
+   "original_filename": "madhyamik-2019-physical-science-official-question-paper-pdf.pdf",
+   "size_bytes": 883201,
+   "sha256": "fd04169b897ab7fd076302e0dbd68d0a7e57cbc2d217dc4bd6abab8d9952d501",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2019-physical-science-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2020",
+   "subject": "bengali",
+   "subject_bn": "বাংলা",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2020/bengali/madhyamik-2020-bengali-official.pdf",
+   "original_filename": "madhyamik-2020-bengali-official-question-paper-pdf.pdf",
+   "size_bytes": 776175,
+   "sha256": "c5ce40ae7ea4a267936c3ffa0216af51a54bcb9a4fbc884e12a817c52a0dcd61",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2020-bengali-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2020-bengali-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/bengali/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2020-bengali-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2020",
+   "subject": "english",
+   "subject_bn": "ইংরেজি",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2020/english/madhyamik-2020-english-official.pdf",
+   "original_filename": "madhyamik-2020-english-official-question-paper-pdf.pdf",
+   "size_bytes": 433670,
+   "sha256": "66fa583f38ca293ef0bfc1fd5ed4b825a8e1c1c03d9cbe87aa3cb01e127847f5",
+   "pages": 7,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2020-english-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2020-english-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/english/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2020-english-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2020",
+   "subject": "geography",
+   "subject_bn": "ভূগোল",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2020/geography/madhyamik-2020-geography-official.pdf",
+   "original_filename": "madhyamik-2020-geography-official-question-paper-pdf.pdf",
+   "size_bytes": 794755,
+   "sha256": "d919f686652da8131a858c3683bc695723658b6b55d9926fa82e1082406a7c2a",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2020-geography-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2020",
+   "subject": "history",
+   "subject_bn": "ইতিহাস",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2020/history/madhyamik-2020-history-official.pdf",
+   "original_filename": "madhyamik-2020-history-official-question-paper-pdf.pdf",
+   "size_bytes": 921277,
+   "sha256": "ac6b0817b3768b1120913cfe87e9e77a8d43be1e7b98dbb4c2b6b291fa06d6fe",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2020-history-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2020-history-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/history/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2020-history-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2020",
+   "subject": "life-science",
+   "subject_bn": "জীবনবিজ্ঞান",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2020/life-science/madhyamik-2020-life-science-official.pdf",
+   "original_filename": "madhyamik-2020-life-science-official-question-paper-pdf.pdf",
+   "size_bytes": 1032413,
+   "sha256": "4538b6c6dc30add35fcc64865fe42d1e50fb1b85bbbd202144f52164bbbe483e",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2020-life-science-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2020-life-science-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/life-science-answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2020-life-science-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2020",
+   "subject": "mathematics",
+   "subject_bn": "গণিত",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2020/mathematics/madhyamik-2020-mathematics-official.pdf",
+   "original_filename": "madhyamik-2020-mathematics-official-question-paper-pdf.pdf",
+   "size_bytes": 753941,
+   "sha256": "dee29705cb1e214f6a28c2f74cd421862f5e8991cff689edfcd41303ec2d1412",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2020-mathematics-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2020",
+   "subject": "physical-science",
+   "subject_bn": "ভৌতবিজ্ঞান",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2020/physical-science/madhyamik-2020-physical-science-official.pdf",
+   "original_filename": "madhyamik-2020-physical-science-official-question-paper-pdf.pdf",
+   "size_bytes": 889833,
+   "sha256": "e2eba16e19b6555e3c468304cb337b1504fa219cdd09a40cf523e56a4a38bf17",
+   "pages": 6,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2020-physical-science-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2022",
+   "subject": "bengali",
+   "subject_bn": "বাংলা",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2022/bengali/madhyamik-2022-bengali-official.pdf",
+   "original_filename": "madhyamik-2022-bengali-official-question-paper-pdf.pdf",
+   "size_bytes": 780987,
+   "sha256": "0d44b758c9d9363ee200deaa3a7ad5dc70bcdf5c572ad9552fca334f02f5a580",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2022-bengali-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2022-bengali-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/bengali/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2022-bengali-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2022",
+   "subject": "english",
+   "subject_bn": "ইংরেজি",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2022/english/madhyamik-2022-english-official.pdf",
+   "original_filename": "madhyamik-2022-english-official-question-paper-pdf.pdf",
+   "size_bytes": 447239,
+   "sha256": "9e076b13fb1a62973d5bf13cd33e74cd212027755f1b9644de6cdfd6a6010071",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2022-english-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2022-english-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/english/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2022-english-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2022",
+   "subject": "geography",
+   "subject_bn": "ভূগোল",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2022/geography/madhyamik-2022-geography-official.pdf",
+   "original_filename": "madhyamik-2022-geography-official-question-paper-pdf.pdf",
+   "size_bytes": 781648,
+   "sha256": "a05a57ff81b7df79cc72b56102a5f7eb8b22adf29497a808f546ea10b6ff526a",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2022-geography-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2022",
+   "subject": "history",
+   "subject_bn": "ইতিহাস",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2022/history/madhyamik-2022-history-official.pdf",
+   "original_filename": "madhyamik-2022-history-official-question-paper-pdf.pdf",
+   "size_bytes": 919149,
+   "sha256": "32e6183cc00d1e55da480028264f193ea55d2e5f5b834764f7c55a82460d0cfd",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2022-history-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2022-history-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/history/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2022-history-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2022",
+   "subject": "life-science",
+   "subject_bn": "জীবনবিজ্ঞান",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2022/life-science/madhyamik-2022-life-science-official.pdf",
+   "original_filename": "madhyamik-2022-life-science-official-question-paper-pdf.pdf",
+   "size_bytes": 954840,
+   "sha256": "a9e3d284dc5c48fd4f9b96e075167c7e3cbd2fee299ab4832b9a5bfa096dfa89",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2022-life-science-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2022-life-science-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/life-science-answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2022-life-science-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2022",
+   "subject": "mathematics",
+   "subject_bn": "গণিত",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2022/mathematics/madhyamik-2022-mathematics-official.pdf",
+   "original_filename": "madhyamik-2022-mathematics-official-question-paper-pdf.pdf",
+   "size_bytes": 707874,
+   "sha256": "d7f7ed6b3b034c8158347a011d05d45dba0e5b6831250362dc0c7aecb6a06b17",
+   "pages": 4,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2022-mathematics-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2022",
+   "subject": "physical-science",
+   "subject_bn": "ভৌতবিজ্ঞান",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2022/physical-science/madhyamik-2022-physical-science-official.pdf",
+   "original_filename": "madhyamik-2022-physical-science-official-question-paper-pdf.pdf",
+   "size_bytes": 855260,
+   "sha256": "d34f15f7b448e5c3da5e8b99b5975960c351f033db2ad202ca9d3672b521fb45",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2022-physical-science-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "subject": "bengali",
+   "subject_bn": "বাংলা",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2023/bengali/madhyamik-2023-bengali-official.pdf",
+   "original_filename": "madhyamik-2023-bengali-official-question-paper-pdf.pdf",
+   "size_bytes": 797474,
+   "sha256": "33c23432f8ae910508c0cda573c7b1bc587cb8c87d4591e6dae399144c9a9aed",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2023-bengali-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2023-bengali-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/bengali/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2023-bengali-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "subject": "english",
+   "subject_bn": "ইংরেজি",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2023/english/madhyamik-2023-english-official.pdf",
+   "original_filename": "madhyamik-2023-english-official-question-paper-pdf.pdf",
+   "size_bytes": 450328,
+   "sha256": "5974c35d51d13d63f9bb03a1c641ebf28e1f544dc6c4142dfe7b3b826d84740a",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2023-english-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2023-english-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/english/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2023-english-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "subject": "geography",
+   "subject_bn": "ভূগোল",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2023/geography/madhyamik-2023-geography-official.pdf",
+   "original_filename": "madhyamik-2023-geography-official-question-paper-pdf.pdf",
+   "size_bytes": 794053,
+   "sha256": "744bd31c44837acdac69b1b223fe686dcd5ca829b5ecccc7bdf93b381bffcaae",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2023-geography-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "subject": "history",
+   "subject_bn": "ইতিহাস",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2023/history/madhyamik-2023-history-official.pdf",
+   "original_filename": "madhyamik-2023-history-official-question-paper-pdf.pdf",
+   "size_bytes": 911215,
+   "sha256": "79e4ec9bf64b3f4aa985cf144ae49e1f4b6738032b62cf9787ee13f061efdfc2",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2023-history-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2023-history-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/history/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2023-history-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "subject": "life-science",
+   "subject_bn": "জীবনবিজ্ঞান",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2023/life-science/madhyamik-2023-life-science-official.pdf",
+   "original_filename": "madhyamik-2023-life-science-official-question-paper-pdf.pdf",
+   "size_bytes": 1007557,
+   "sha256": "8579764979672a52adddba4adc89405ff49660451812d96bb92a138be91ecb0a",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2023-life-science-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2023-life-science-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/life-science-answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2023-life-science-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "subject": "mathematics",
+   "subject_bn": "গণিত",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2023/mathematics/madhyamik-2023-mathematics-official.pdf",
+   "original_filename": "madhyamik-2023-mathematics-official-question-paper-pdf.pdf",
+   "size_bytes": 751812,
+   "sha256": "2017ed06d9e8a5671b2bf0b959f939ebbfad4da3a5fdd718637cec5740c8782b",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2023-mathematics-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2023",
+   "subject": "physical-science",
+   "subject_bn": "ভৌতবিজ্ঞান",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2023/physical-science/madhyamik-2023-physical-science-official.pdf",
+   "original_filename": "madhyamik-2023-physical-science-official-question-paper-pdf.pdf",
+   "size_bytes": 897157,
+   "sha256": "bd1867b8cba6a01798af29f1e43f5010cff6a4575903ad206910e9f90cc5c644",
+   "pages": 6,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2023-physical-science-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "subject": "bengali",
+   "subject_bn": "বাংলা",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2024/bengali/madhyamik-2024-bengali-official.pdf",
+   "original_filename": "madhyamik-2024-bengali-official-question-paper-pdf.pdf",
+   "size_bytes": 794278,
+   "sha256": "5fe7838fac34a8ffa54627de63cc7bfbc7a0de621c90176d1f98c123b9a8d861",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2024-bengali-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2024-bengali-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/bengali/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2024-bengali-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "subject": "english",
+   "subject_bn": "ইংরেজি",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2024/english/madhyamik-2024-english-official.pdf",
+   "original_filename": "madhyamik-2024-english-official-question-paper-pdf.pdf",
+   "size_bytes": 443632,
+   "sha256": "16985276e06758fc8d2830f21e8d7eae60f5024f300192dca3cf73c908bb17b8",
+   "pages": 7,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2024-english-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2024-english-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/english/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2024-english-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "subject": "geography",
+   "subject_bn": "ভূগোল",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2024/geography/madhyamik-2024-geography-official.pdf",
+   "original_filename": "madhyamik-2024-geography-official-question-paper-pdf.pdf",
+   "size_bytes": 918224,
+   "sha256": "1edfc1f8bc2310616ad0eec9ecc810a93375c65460db879d0c3243dba957353d",
+   "pages": 6,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2024-geography-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "subject": "history",
+   "subject_bn": "ইতিহাস",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2024/history/madhyamik-2024-history-official.pdf",
+   "original_filename": "madhyamik-2024-history-official-question-paper-pdf.pdf",
+   "size_bytes": 854037,
+   "sha256": "698cd0008dcb20fee5455ed86c138f9101ab99a195d1b030814eb9935c418ab9",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2024-history-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2024-history-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/history/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2024-history-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "subject": "life-science",
+   "subject_bn": "জীবনবিজ্ঞান",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2024/life-science/madhyamik-2024-life-science-official.pdf",
+   "original_filename": "madhyamik-2024-life-science-official-question-paper-pdf.pdf",
+   "size_bytes": 949362,
+   "sha256": "046dc9ecbc1a579a4148afb13cff5a9c7124189eb6ffbc1c113be3d162e78114",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2024-life-science-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2024-life-science-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/life-science-answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2024-life-science-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "subject": "mathematics",
+   "subject_bn": "গণিত",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2024/mathematics/madhyamik-2024-mathematics-official.pdf",
+   "original_filename": "madhyamik-2024-mathematics-official-question-paper-pdf.pdf",
+   "size_bytes": 758454,
+   "sha256": "02c112d3b798a7271258e7a6f16fdb910d2f82a445f2a6f110305b7297604a99",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2024-mathematics-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2024",
+   "subject": "physical-science",
+   "subject_bn": "ভৌতবিজ্ঞান",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2024/physical-science/madhyamik-2024-physical-science-official.pdf",
+   "original_filename": "madhyamik-2024-physical-science-official-question-paper-pdf.pdf",
+   "size_bytes": 887483,
+   "sha256": "d24ba48ad07cfd0e5d5450993918d029e55e9f765b48425623cf7364f41b8bcf",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2024-physical-science-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "bengali",
+   "subject_bn": "বাংলা",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2025/bengali/madhyamik-2025-bengali-official.pdf",
+   "original_filename": "madhyamik-2025-bengali-official-question-paper-pdf.pdf",
+   "size_bytes": 764340,
+   "sha256": "64acedbbbea36f5bbbe08f108998a444634c7afe610fc92ca18993bbb083d54f",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2025-bengali-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2025-bengali-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/bengali/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2025-bengali-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "english",
+   "subject_bn": "ইংরেজি",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2025/english/madhyamik-2025-english-official.pdf",
+   "original_filename": "madhyamik-2025-english-official-question-paper-pdf.pdf",
+   "size_bytes": 438533,
+   "sha256": "d9bc71494f635d8d3fec6edfe8a710fb3d3e112b1ce915e5635e9c0982815576",
+   "pages": 7,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2025-english-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2025-english-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/english/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2025-english-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "geography",
+   "subject_bn": "ভূগোল",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2025/geography/madhyamik-2025-geography-official.pdf",
+   "original_filename": "madhyamik-2025-geography-official-question-paper-pdf.pdf",
+   "size_bytes": 934786,
+   "sha256": "3f35811e08210e254e3f9e701b73de251d8d0bc0f855b297abc1a51b946e14fa",
+   "pages": 6,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2025-geography-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2025-geography-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/geography-answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2025-geography-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "history",
+   "subject_bn": "ইতিহাস",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2025/history/madhyamik-2025-history-official.pdf",
+   "original_filename": "madhyamik-2025-history-official-question-paper-pdf.pdf",
+   "size_bytes": 923824,
+   "sha256": "9b37fdd44be68970cc2eb40da68f0c1cf1824477c695012ecae6dbcc0ca3ce5a",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2025-history-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2025-history-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/history/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2025-history-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "life-science",
+   "subject_bn": "জীবনবিজ্ঞান",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2025/life-science/madhyamik-2025-life-science-official.pdf",
+   "original_filename": "madhyamik-2025-life-science-official-question-paper-pdf.pdf",
+   "size_bytes": 957044,
+   "sha256": "6f5f20fb2fba1e792b7b6bb534bf4b95a659a689623214fa33921b926306f0fa",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2025-life-science-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2025-life-science-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/life-science-answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2025-life-science-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "mathematics",
+   "subject_bn": "গণিত",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2025/mathematics/madhyamik-2025-mathematics-official.pdf",
+   "original_filename": "madhyamik-2025-mathematics-official-question-paper-pdf.pdf",
+   "size_bytes": 671051,
+   "sha256": "130af3ec46f4a06ceadd9951204cd9933973d50d306fa564dffae4f384d3adbb",
+   "pages": 4,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2025-mathematics-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2025",
+   "subject": "physical-science",
+   "subject_bn": "ভৌতবিজ্ঞান",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2025/physical-science/madhyamik-2025-physical-science-official.pdf",
+   "original_filename": "madhyamik-2025-physical-science-official-question-paper-pdf.pdf",
+   "size_bytes": 875984,
+   "sha256": "b77373a884b19bf50d714ddef4f0033080316ca7f4deb7c21001c994d34f7057",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2025-physical-science-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "bengali",
+   "subject_bn": "বাংলা",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2026/bengali/madhyamik-2026-bengali-official.pdf",
+   "original_filename": "madhyamik-2026-bengali-official-question-paper-pdf.pdf",
+   "size_bytes": 801668,
+   "sha256": "9197752017eb6f85b8886e38582ba62a30a503903ecc48003289a6c58d9da337",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-bengali-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-bengali-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/bengali/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-bengali-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "bengali",
+   "subject_bn": "বাংলা",
+   "kind": "scan",
+   "path": "bangalakotha.com/class-10/pyq/2026/bengali/madhyamik-2026-bengali-scan.pdf",
+   "original_filename": "madhyamik-2026-bengali-question-paper-pdf.pdf",
+   "size_bytes": 7421300,
+   "sha256": "a7ce4749265b95ac71e03cbb92f470719323af729ec49c5f98dd38648a2911d6",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2026-bengali-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-bengali-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "english",
+   "subject_bn": "ইংরেজি",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2026/english/madhyamik-2026-english-official.pdf",
+   "original_filename": "madhyamik-2026-english-official-question-paper-pdf.pdf",
+   "size_bytes": 448617,
+   "sha256": "ea59f38c4bf3c046b929fd69926760ef5a19793c9861653450a6fbed4e5a7cb4",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-english-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-english-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/english/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-english-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "english",
+   "subject_bn": "ইংরেজি",
+   "kind": "updated-scan",
+   "path": "bangalakotha.com/class-10/pyq/2026/english/madhyamik-2026-english-updated-scan.pdf",
+   "original_filename": "madhyamik-2026-english-question-paper-pdf-updated.pdf",
+   "size_bytes": 1269392,
+   "sha256": "8138550207af757cbc9b7b8b81f9579806eaa05b09159cbafa7d682968c593e1",
+   "pages": 13,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2026-english-question-paper/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-english-question-paper-pdf-updated.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "geography",
+   "subject_bn": "ভূগোল",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2026/geography/madhyamik-2026-geography-official.pdf",
+   "original_filename": "madhyamik-2026-geography-official-question-paper-pdf.pdf",
+   "size_bytes": 925599,
+   "sha256": "0f41392142746c5283fa287a2fc93f91f006cc93e2ea0be05581cc06c90dcb11",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-geography-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-geography-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/geography-answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-geography-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "geography",
+   "subject_bn": "ভূগোল",
+   "kind": "bengali-version",
+   "path": "bangalakotha.com/class-10/pyq/2026/geography/madhyamik-2026-geography-bengali-version.pdf",
+   "original_filename": "madhyamik-2026-geography-question-paper-bengali-version-pdf.pdf",
+   "size_bytes": 4484362,
+   "sha256": "1e3b586bfcbd3d3df90d6c659be728fb20284d276633c06ac0afdd6e3feb6853",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2026-geography-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-geography-question-paper-bengali-version-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "geography",
+   "subject_bn": "ভূগোল",
+   "kind": "english-version",
+   "path": "bangalakotha.com/class-10/pyq/2026/geography/madhyamik-2026-geography-english-version.pdf",
+   "original_filename": "madhyamik-2026-geography-question-paper-english-version-pdf.pdf",
+   "size_bytes": 4848104,
+   "sha256": "9e9bb504d1b3603a9abb511846ac5405119426bcf6da52bc6eacb1727576dbea",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2026-geography-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-geography-question-paper-english-version-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "history",
+   "subject_bn": "ইতিহাস",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2026/history/madhyamik-2026-history-official.pdf",
+   "original_filename": "madhyamik-2026-history-official-question-paper-pdf.pdf",
+   "size_bytes": 856459,
+   "sha256": "76a802ebbb3de17c3f75c4350521f59546c7efa40dffadfdacb9b6521e89524c",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-history-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-history-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/history/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-history-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "life-science",
+   "subject_bn": "জীবনবিজ্ঞান",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2026/life-science/madhyamik-2026-life-science-official.pdf",
+   "original_filename": "madhyamik-2026-life-science-official-question-paper-pdf.pdf",
+   "size_bytes": 1084593,
+   "sha256": "45efd8acb284b092b6188837c9777583f82d9650ac35206c92acb7c9f9c0d288",
+   "pages": 6,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-life-science-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-life-science-official-question-paper-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/answer-sheet/life-science-answer-sheet/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-life-science-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "life-science",
+   "subject_bn": "জীবনবিজ্ঞান",
+   "kind": "bengali-version",
+   "path": "bangalakotha.com/class-10/pyq/2026/life-science/madhyamik-2026-life-science-bengali-version.pdf",
+   "original_filename": "madhyamik-2026-life-science-question-paper-bengali-version-pdf.pdf",
+   "size_bytes": 5491097,
+   "sha256": "173d5d9a3e0835ae1b9c18ce83edd6f624e4efc01347ad0434586d2010ef837e",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2026-life-science-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-life-science-question-paper-bengali-version-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "life-science",
+   "subject_bn": "জীবনবিজ্ঞান",
+   "kind": "english-version",
+   "path": "bangalakotha.com/class-10/pyq/2026/life-science/madhyamik-2026-life-science-english-version.pdf",
+   "original_filename": "madhyamik-2026-life-science-question-paper-english-version-pdf.pdf",
+   "size_bytes": 5875255,
+   "sha256": "dfdf4e1ea0a5f146ef5e9564e880539d1113639785a1210f36c772688d1775df",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2026-life-science-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-life-science-question-paper-english-version-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "mathematics",
+   "subject_bn": "গণিত",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2026/mathematics/madhyamik-2026-mathematics-official.pdf",
+   "original_filename": "madhyamik-2026-mathematics-official-question-paper-pdf.pdf",
+   "size_bytes": 709029,
+   "sha256": "650129585c34ec2a75e5b4874b0f6b5e15768b4304ac6bf0bb16731f57fbd607",
+   "pages": 4,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-mathematics-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "mathematics",
+   "subject_bn": "গণিত",
+   "kind": "bengali-version",
+   "path": "bangalakotha.com/class-10/pyq/2026/mathematics/madhyamik-2026-mathematics-bengali-version.pdf",
+   "original_filename": "madhyamik-2026-mathematics-question-paper-bengali-version.pdf",
+   "size_bytes": 4947179,
+   "sha256": "71d840f3b8ff57b0e4ddecc8da89d926d5d5a808244f4be7f6df77ad55116a40",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/question-paper/mathematics/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-mathematics-question-paper-bengali-version.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2026-mathematics-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-mathematics-question-paper-bengali-version.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/question-paper/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-mathematics-question-paper-bengali-version.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "mathematics",
+   "subject_bn": "গণিত",
+   "kind": "english-version",
+   "path": "bangalakotha.com/class-10/pyq/2026/mathematics/madhyamik-2026-mathematics-english-version.pdf",
+   "original_filename": "madhyamik-2026-mathematics-question-paper-english-version.pdf",
+   "size_bytes": 4435541,
+   "sha256": "bf0bfb9fbd41884bc6ce7bc55a705151435b076bc1debdf00b57b3cdd78a4e7b",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2026-mathematics-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-mathematics-question-paper-english-version.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "physical-science",
+   "subject_bn": "ভৌতবিজ্ঞান",
+   "kind": "official",
+   "path": "bangalakotha.com/class-10/pyq/2026/physical-science/madhyamik-2026-physical-science-official.pdf",
+   "original_filename": "madhyamik-2026-physical-science-official-question-paper-pdf.pdf",
+   "size_bytes": 856554,
+   "sha256": "560b844043ef08cfedf562621f282e2d1ec8109a9b636f76c35c96f7f8440026",
+   "pages": 5,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-physical-science-official-question-paper-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "physical-science",
+   "subject_bn": "ভৌতবিজ্ঞান",
+   "kind": "bengali-version",
+   "path": "bangalakotha.com/class-10/pyq/2026/physical-science/madhyamik-2026-physical-science-bengali-version.pdf",
+   "original_filename": "madhyamik-2026-physical-science-question-paper-bengali-version-pdf.pdf",
+   "size_bytes": 5065396,
+   "sha256": "202506d54ab85a537b604f29fc44da48aec619282c195cb400f6518e9dbe3b2f",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/category/question-paper/physical-science/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-physical-science-question-paper-bengali-version-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2026-physical-science-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-physical-science-question-paper-bengali-version-pdf.pdf"
+    },
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/question-paper/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-physical-science-question-paper-bengali-version-pdf.pdf"
+    }
+   ]
+  },
+  {
+   "year": "2026",
+   "subject": "physical-science",
+   "subject_bn": "ভৌতবিজ্ঞান",
+   "kind": "english-version",
+   "path": "bangalakotha.com/class-10/pyq/2026/physical-science/madhyamik-2026-physical-science-english-version.pdf",
+   "original_filename": "madhyamik-2026-physical-science-question-paper-english-version-pdf.pdf",
+   "size_bytes": 4914342,
+   "sha256": "cef508c9ff1fb5c3e47c0036829de0f93b3e9fec0aed54070a217bd163a2831f",
+   "pages": 8,
+   "occurrences": [
+    {
+     "source_site": "madhyamikquestionpapers.com",
+     "source_page": "https://madhyamikquestionpapers.com/madhyamik-2026-physical-science-question-paper-pdf-download/",
+     "download_url": "https://madhyamikquestionpapers.com/uploads/madhyamik-2026-physical-science-question-paper-english-version-pdf.pdf"
+    }
+   ]
+  }
+ ],
+ "failures": [],
+ "source_sites": [
+  "https://madhyamikquestionpapers.com"
+ ]
 }
