@@ -9,14 +9,15 @@ deploy হয় না (Cloudflare/Vercel-এ যায় না), আর ছ�
 ছাত্রদের জন্য PDF আলাদা করে তৈরি করা হয় (নিচে "Watermark নিয়ে সতর্কতা" দেখো)।
 
 **শেষ হালনাগাদ:** ১৭ ডিসেম্বর ২০২৬
-**মোট সংগ্রহ:** ৪২৮টি PDF, প্রায় ৮৩৬ MB
+**মোট সংগ্রহ:** ৬০১টি PDF file (৪২৮টি প্রশ্নপত্র + বইয়ের ১৭৩টি file; ১২৫টি বইয়ের মধ্যে ৩৪টি বড় বই part-এ ভাগ করা), প্রায় ৪.১ GB
 
 | Collection | কী আছে | PDF | আকার |
 |---|---|---:|---:|
 | `bangalakotha.com/class-10/pyq/` | মাধ্যমিক (Class 10) বিগত বছরের প্রশ্ন, 2015–2026 | 216 | ~365 MB |
 | `bangalakotha.com/higher-secondary/mukta-vidyalaya/pyq/` | মুক্ত বিদ্যালয় উচ্চমাধ্যমিক প্রশ্ন (WBCROS) | 103 | ~208 MB |
 | `bangalakotha.com/secondary/mukta-vidyalaya/pyq/` | মুক্ত বিদ্যালয় মাধ্যমিক প্রশ্ন (WBCROS) | 109 | ~263 MB |
-| **মোট** | | **428** | **~836 MB** |
+| `bangalakotha.com/books/` | wbbsebooks.com থেকে বই (WBBSE 66টা + NCERT Class 5-এর 59টা chapter; 34টা বড় বই 82টা part-এ) | 173 | ~3.26 GB |
+| **মোট (push হওয়া)** | | **601** | **~4.1 GB** |
 
 ---
 
@@ -165,6 +166,26 @@ field গুলো উচ্চমাধ্যমিকের index-এর ম�
 
 ---
 
+## Collection ৪: বই — `bangalakotha.com/books/`
+
+[wbbsebooks.com](https://wbbsebooks.com/) থেকে সংগ্রহ করা বই। Site-এ MediaFire
+link ছিল না — Google Drive আর NCERT-র server থেকে download করা।
+**125টা বই, repo-তে 173টা PDF file** (91টা পুরো বই + 34টা বড় বই
+82টা part-এ ভাগ করা, কারণ GitHub API-তে ~31 MiB-এর (blob) / ~40 MiB-এর
+(contents) বেশি file ওঠে না; part গুলোতে আসল page/quality অপরিবর্তিত,
+`index.json`-এ প্রতি বইয়ের `parts[]`-এ page range দেওয়া আছে)।
+
+| অংশ | বই | বিবরণ |
+|---|---:|---|
+| `books/wbbse/` | 66 | WBBSE বই, pre-primary–Class 12, class অনুযায়ী folder |
+| `books/ncert/class-5/` | 59 | NCERT Class 5 chapter PDF |
+
+Site-এর 1159টা link-এর মধ্যে 1030টা ব্যর্থ (NCERT server সাড়া দেয়নি /
+Drive file মুছে ফেলা) — সব ব্যর্থ item-এর link `books/index.json`-এ আছে।
+বিস্তারিত: `bangalakotha.com/books/README.md`।
+
+---
+
 ## File-এর নামের নিয়ম
 
 **Class 10:** `madhyamik-<সাল>-<বিষয়>[-suffix].pdf`
@@ -228,7 +249,8 @@ free promotion হবে। ছাত্রদের download-এর PDF বা�
 | madhyamikquestionpapers.com থেকে মাধ্যমিক PYQ (2017–2019 নতুন সাল, official, version scan, bundle) | +95 | [`3a23505`](https://github.com/differentstudy2/sourcefiles/commit/3a2350577194a5987f8077be98c3833bfe1f1dc8) |
 | sciencetips.in থেকে মাধ্যমিক PYQ (2015–2016 নতুন সাল) + index-এর পুরনো path ঠিক করা | +76 | [`b83f638`](https://github.com/differentstudy2/sourcefiles/commit/b83f638bf78cd3599a47109f0c0fdfbb9aadecbf) |
 | wbcros.ac.in থেকে মুক্ত বিদ্যালয় উচ্চমাধ্যমিক (103) + মাধ্যমিক (109) | +212 | [`4153de8`](https://github.com/differentstudy2/sourcefiles/commit/4153de84dd25b3fbd67c75d17fb5c9436bd3f062) |
-| **মোট** | **428** | |
+| wbbsebooks.com থেকে বই (125টা বই; বড় 34টা part-এ ভাগ করে) | +173 file | |
+| **মোট (push হওয়া)** | **601** | |
 
 প্রতিটা download-এর সময় file যাচাই করা হয়েছে: আসল PDF কিনা (`%PDF` header),
 size, SHA-256, page count। একই file দুই জায়গায় থাকলে SHA-256 মিলিয়ে
